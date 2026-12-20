@@ -1,0 +1,8 @@
+﻿영상,정답,찍은 방향,조각 수,가장 가까운 조각이 deadlift,가장 가까운 조각이 lunge,가장 가까운 조각이 squat_clean,가장 가까운 학습 영상(조각 수),가장 가까운 거리(평균)
+deadlift_21,deadlift,대각선 앞,49,26.0,0.0,23.0,"squat_clean_11 23, deadlift_02 12, deadlift_13 6",7.58
+deadlift_22,deadlift,옆,39,39.0,0.0,0.0,"deadlift_11 17, deadlift_01 8, deadlift_04 6",6.39
+lunge_21,lunge,대각선 앞,29,0.0,29.0,0.0,"lunge_15 12, lunge_02 7, lunge_04 4",6.3
+lunge_22,lunge,옆,29,0.0,29.0,0.0,"lunge_07 19, lunge_01 9, lunge_13 1",6.55
+squat_clean_21,squat_clean,대각선 앞,52,5.0,0.0,47.0,"squat_clean_11 30, squat_clean_07 17, deadlift_02 5",7.81
+squat_clean_22,squat_clean,옆,52,28.0,6.0,18.0,"deadlift_11 16, squat_clean_11 7, lunge_11 6",8.99
+참고: 학습 조각에서 다른 학습 영상까지,,,328,,,,,7.81

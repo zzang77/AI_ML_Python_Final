@@ -1,0 +1,2287 @@
+﻿모델,시드,영상,조각,시작초,정답,예측,평균 전 예측,deadlift,lunge,squat_clean
+베이스라인,0,deadlift_21,0,0.0,deadlift,lunge,lunge,0.395,0.605,0.0
+베이스라인,0,deadlift_21,1,0.5,deadlift,deadlift,deadlift,0.854,0.146,0.0
+베이스라인,0,deadlift_21,2,1.0,deadlift,deadlift,deadlift,0.998,0.002,0.0
+베이스라인,0,deadlift_21,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_21,4,2.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,5,2.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,6,3.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,7,3.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,8,4.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,0,deadlift_21,9,4.5,deadlift,deadlift,deadlift,0.975,0.024,0.001
+베이스라인,0,deadlift_21,10,5.0,deadlift,lunge,lunge,0.063,0.937,0.0
+베이스라인,0,deadlift_21,11,5.5,deadlift,lunge,lunge,0.025,0.975,0.0
+베이스라인,0,deadlift_21,12,6.0,deadlift,lunge,lunge,0.041,0.959,0.0
+베이스라인,0,deadlift_21,13,6.5,deadlift,lunge,lunge,0.045,0.955,0.0
+베이스라인,0,deadlift_21,14,7.0,deadlift,lunge,lunge,0.068,0.932,0.0
+베이스라인,0,deadlift_21,15,7.5,deadlift,deadlift,deadlift,0.972,0.027,0.0
+베이스라인,0,deadlift_21,16,8.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,17,8.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,18,9.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,19,9.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,0,deadlift_21,20,10.0,deadlift,deadlift,deadlift,0.996,0.001,0.002
+베이스라인,0,deadlift_21,21,10.5,deadlift,lunge,lunge,0.304,0.695,0.001
+베이스라인,0,deadlift_21,22,11.0,deadlift,lunge,lunge,0.011,0.989,0.0
+베이스라인,0,deadlift_21,23,11.5,deadlift,lunge,lunge,0.033,0.967,0.0
+베이스라인,0,deadlift_21,24,12.0,deadlift,deadlift,deadlift,0.937,0.063,0.0
+베이스라인,0,deadlift_21,25,12.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,26,13.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,27,13.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,0,deadlift_21,28,14.0,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,deadlift_21,29,14.5,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,0,deadlift_21,30,15.0,deadlift,deadlift,deadlift,0.911,0.087,0.002
+베이스라인,0,deadlift_21,31,15.5,deadlift,lunge,lunge,0.018,0.982,0.0
+베이스라인,0,deadlift_21,32,16.0,deadlift,lunge,lunge,0.034,0.966,0.0
+베이스라인,0,deadlift_21,33,16.5,deadlift,deadlift,deadlift,0.982,0.018,0.0
+베이스라인,0,deadlift_21,34,17.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,35,17.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,36,18.0,deadlift,deadlift,deadlift,0.997,0.0,0.002
+베이스라인,0,deadlift_21,37,18.5,deadlift,deadlift,deadlift,0.995,0.0,0.005
+베이스라인,0,deadlift_21,38,19.0,deadlift,deadlift,deadlift,0.932,0.067,0.001
+베이스라인,0,deadlift_21,39,19.5,deadlift,lunge,lunge,0.02,0.98,0.0
+베이스라인,0,deadlift_21,40,20.0,deadlift,lunge,lunge,0.309,0.691,0.0
+베이스라인,0,deadlift_21,41,20.5,deadlift,deadlift,deadlift,0.999,0.001,0.0
+베이스라인,0,deadlift_21,42,21.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,43,21.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,0,deadlift_21,44,22.0,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,deadlift_21,45,22.5,deadlift,deadlift,deadlift,0.995,0.003,0.002
+베이스라인,0,deadlift_21,46,23.0,deadlift,lunge,lunge,0.122,0.878,0.0
+베이스라인,0,deadlift_21,47,23.5,deadlift,lunge,lunge,0.013,0.987,0.0
+베이스라인,0,deadlift_21,48,24.0,deadlift,deadlift,deadlift,0.753,0.247,0.0
+베이스라인,0,deadlift_21,49,24.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_21,50,25.0,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,5,2.5,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,deadlift_22,6,3.0,deadlift,deadlift,deadlift,0.998,0.0,0.001
+베이스라인,0,deadlift_22,7,3.5,deadlift,deadlift,deadlift,0.995,0.004,0.001
+베이스라인,0,deadlift_22,8,4.0,deadlift,deadlift,deadlift,0.997,0.002,0.0
+베이스라인,0,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,13,6.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_22,14,7.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_22,15,7.5,deadlift,deadlift,deadlift,0.998,0.001,0.001
+베이스라인,0,deadlift_22,16,8.0,deadlift,deadlift,deadlift,0.993,0.005,0.002
+베이스라인,0,deadlift_22,17,8.5,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,0,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,21,10.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_22,22,11.0,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,0,deadlift_22,23,11.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_22,24,12.0,deadlift,deadlift,deadlift,0.998,0.001,0.001
+베이스라인,0,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,31,15.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_22,32,16.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,deadlift_22,36,18.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,deadlift_22,37,18.5,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,0,deadlift_22,38,19.0,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,0,deadlift_22,39,19.5,deadlift,deadlift,deadlift,0.995,0.0,0.004
+베이스라인,0,deadlift_22,40,20.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,lunge_21,0,0.0,lunge,lunge,lunge,0.004,0.994,0.002
+베이스라인,0,lunge_21,1,0.5,lunge,lunge,lunge,0.006,0.987,0.006
+베이스라인,0,lunge_21,2,1.0,lunge,lunge,lunge,0.006,0.968,0.027
+베이스라인,0,lunge_21,3,1.5,lunge,lunge,lunge,0.005,0.818,0.178
+베이스라인,0,lunge_21,4,2.0,lunge,lunge,lunge,0.006,0.805,0.19
+베이스라인,0,lunge_21,5,2.5,lunge,lunge,lunge,0.005,0.978,0.016
+베이스라인,0,lunge_21,6,3.0,lunge,lunge,lunge,0.059,0.935,0.006
+베이스라인,0,lunge_21,7,3.5,lunge,lunge,lunge,0.344,0.653,0.003
+베이스라인,0,lunge_21,8,4.0,lunge,lunge,lunge,0.113,0.886,0.001
+베이스라인,0,lunge_21,9,4.5,lunge,lunge,lunge,0.33,0.67,0.0
+베이스라인,0,lunge_21,10,5.0,lunge,lunge,lunge,0.402,0.597,0.001
+베이스라인,0,lunge_21,11,5.5,lunge,lunge,lunge,0.283,0.715,0.002
+베이스라인,0,lunge_21,12,6.0,lunge,lunge,lunge,0.343,0.656,0.001
+베이스라인,0,lunge_21,13,6.5,lunge,lunge,lunge,0.288,0.708,0.005
+베이스라인,0,lunge_21,14,7.0,lunge,lunge,lunge,0.077,0.897,0.027
+베이스라인,0,lunge_21,15,7.5,lunge,lunge,lunge,0.006,0.99,0.004
+베이스라인,0,lunge_21,16,8.0,lunge,lunge,lunge,0.003,0.994,0.002
+베이스라인,0,lunge_21,17,8.5,lunge,lunge,lunge,0.009,0.965,0.026
+베이스라인,0,lunge_21,18,9.0,lunge,lunge,lunge,0.071,0.905,0.024
+베이스라인,0,lunge_21,19,9.5,lunge,lunge,lunge,0.315,0.683,0.002
+베이스라인,0,lunge_21,20,10.0,lunge,lunge,lunge,0.31,0.689,0.001
+베이스라인,0,lunge_21,21,10.5,lunge,lunge,lunge,0.308,0.692,0.0
+베이스라인,0,lunge_21,22,11.0,lunge,lunge,lunge,0.279,0.72,0.001
+베이스라인,0,lunge_21,23,11.5,lunge,lunge,lunge,0.322,0.677,0.001
+베이스라인,0,lunge_21,24,12.0,lunge,lunge,lunge,0.299,0.7,0.001
+베이스라인,0,lunge_21,25,12.5,lunge,deadlift,deadlift,0.614,0.384,0.002
+베이스라인,0,lunge_21,26,13.0,lunge,lunge,lunge,0.184,0.757,0.058
+베이스라인,0,lunge_21,27,13.5,lunge,lunge,lunge,0.011,0.981,0.008
+베이스라인,0,lunge_21,28,14.0,lunge,lunge,lunge,0.004,0.988,0.008
+베이스라인,0,lunge_21,29,14.5,lunge,lunge,lunge,0.009,0.946,0.045
+베이스라인,0,lunge_21,30,15.0,lunge,lunge,lunge,0.103,0.869,0.028
+베이스라인,0,lunge_22,0,0.0,lunge,lunge,lunge,0.001,0.994,0.005
+베이스라인,0,lunge_22,1,0.5,lunge,lunge,lunge,0.0,0.995,0.004
+베이스라인,0,lunge_22,2,1.0,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,0,lunge_22,3,1.5,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,0,lunge_22,4,2.0,lunge,lunge,lunge,0.0,0.984,0.016
+베이스라인,0,lunge_22,5,2.5,lunge,lunge,lunge,0.001,0.984,0.015
+베이스라인,0,lunge_22,6,3.0,lunge,lunge,lunge,0.001,0.988,0.011
+베이스라인,0,lunge_22,7,3.5,lunge,lunge,lunge,0.003,0.99,0.007
+베이스라인,0,lunge_22,8,4.0,lunge,lunge,lunge,0.08,0.894,0.026
+베이스라인,0,lunge_22,9,4.5,lunge,lunge,lunge,0.311,0.683,0.007
+베이스라인,0,lunge_22,10,5.0,lunge,lunge,lunge,0.126,0.826,0.048
+베이스라인,0,lunge_22,11,5.5,lunge,lunge,lunge,0.248,0.431,0.321
+베이스라인,0,lunge_22,12,6.0,lunge,deadlift,deadlift,0.612,0.35,0.038
+베이스라인,0,lunge_22,13,6.5,lunge,lunge,lunge,0.07,0.92,0.01
+베이스라인,0,lunge_22,14,7.0,lunge,lunge,lunge,0.004,0.987,0.009
+베이스라인,0,lunge_22,15,7.5,lunge,lunge,lunge,0.0,0.998,0.001
+베이스라인,0,lunge_22,16,8.0,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,0,lunge_22,17,8.5,lunge,lunge,lunge,0.0,0.997,0.003
+베이스라인,0,lunge_22,18,9.0,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,0,lunge_22,19,9.5,lunge,lunge,lunge,0.0,0.998,0.001
+베이스라인,0,lunge_22,20,10.0,lunge,lunge,lunge,0.001,0.987,0.012
+베이스라인,0,lunge_22,21,10.5,lunge,lunge,lunge,0.11,0.858,0.033
+베이스라인,0,lunge_22,22,11.0,lunge,deadlift,deadlift,0.514,0.476,0.009
+베이스라인,0,lunge_22,23,11.5,lunge,deadlift,deadlift,0.412,0.382,0.206
+베이스라인,0,lunge_22,24,12.0,lunge,deadlift,deadlift,0.804,0.188,0.008
+베이스라인,0,lunge_22,25,12.5,lunge,lunge,lunge,0.288,0.704,0.007
+베이스라인,0,lunge_22,26,13.0,lunge,lunge,lunge,0.007,0.984,0.008
+베이스라인,0,lunge_22,27,13.5,lunge,lunge,lunge,0.001,0.999,0.0
+베이스라인,0,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,0,lunge_22,29,14.5,lunge,lunge,lunge,0.001,0.995,0.005
+베이스라인,0,lunge_22,30,15.0,lunge,lunge,lunge,0.015,0.979,0.006
+베이스라인,0,squat_clean_21,0,0.0,squat_clean,lunge,lunge,0.347,0.653,0.001
+베이스라인,0,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,0.997,0.002,0.0
+베이스라인,0,squat_clean_21,2,1.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,squat_clean_21,3,1.5,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,squat_clean_21,4,2.0,squat_clean,deadlift,deadlift,0.994,0.0,0.005
+베이스라인,0,squat_clean_21,5,2.5,squat_clean,deadlift,deadlift,0.994,0.0,0.006
+베이스라인,0,squat_clean_21,6,3.0,squat_clean,deadlift,deadlift,0.986,0.0,0.014
+베이스라인,0,squat_clean_21,7,3.5,squat_clean,deadlift,deadlift,0.953,0.0,0.047
+베이스라인,0,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.015,0.001,0.984
+베이스라인,0,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.001,0.001,0.999
+베이스라인,0,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,0,squat_clean_21,13,6.5,squat_clean,squat_clean,squat_clean,0.009,0.091,0.9
+베이스라인,0,squat_clean_21,14,7.0,squat_clean,deadlift,deadlift,0.493,0.407,0.1
+베이스라인,0,squat_clean_21,15,7.5,squat_clean,deadlift,deadlift,0.993,0.002,0.005
+베이스라인,0,squat_clean_21,16,8.0,squat_clean,deadlift,deadlift,0.993,0.0,0.007
+베이스라인,0,squat_clean_21,17,8.5,squat_clean,deadlift,deadlift,0.995,0.0,0.005
+베이스라인,0,squat_clean_21,18,9.0,squat_clean,deadlift,deadlift,0.978,0.0,0.022
+베이스라인,0,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.307,0.001,0.692
+베이스라인,0,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.002,0.002,0.996
+베이스라인,0,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.001,0.001,0.998
+베이스라인,0,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+베이스라인,0,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_21,24,12.0,squat_clean,squat_clean,squat_clean,0.001,0.007,0.992
+베이스라인,0,squat_clean_21,25,12.5,squat_clean,deadlift,deadlift,0.377,0.265,0.359
+베이스라인,0,squat_clean_21,26,13.0,squat_clean,deadlift,deadlift,0.989,0.004,0.007
+베이스라인,0,squat_clean_21,27,13.5,squat_clean,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,0,squat_clean_21,28,14.0,squat_clean,deadlift,deadlift,0.995,0.0,0.005
+베이스라인,0,squat_clean_21,29,14.5,squat_clean,deadlift,deadlift,0.644,0.001,0.355
+베이스라인,0,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.005,0.0,0.994
+베이스라인,0,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,0,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_21,34,17.0,squat_clean,squat_clean,squat_clean,0.007,0.042,0.951
+베이스라인,0,squat_clean_21,35,17.5,squat_clean,deadlift,deadlift,0.837,0.092,0.071
+베이스라인,0,squat_clean_21,36,18.0,squat_clean,deadlift,deadlift,0.998,0.001,0.002
+베이스라인,0,squat_clean_21,37,18.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,squat_clean_21,38,19.0,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,squat_clean_21,39,19.5,squat_clean,deadlift,deadlift,0.692,0.0,0.308
+베이스라인,0,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.014,0.001,0.985
+베이스라인,0,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.001,0.998
+베이스라인,0,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,0,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_21,44,22.0,squat_clean,squat_clean,squat_clean,0.001,0.003,0.996
+베이스라인,0,squat_clean_21,45,22.5,squat_clean,lunge,lunge,0.133,0.455,0.412
+베이스라인,0,squat_clean_21,46,23.0,squat_clean,deadlift,deadlift,0.97,0.017,0.013
+베이스라인,0,squat_clean_21,47,23.5,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,squat_clean_21,48,24.0,squat_clean,deadlift,deadlift,0.992,0.0,0.008
+베이스라인,0,squat_clean_21,49,24.5,squat_clean,deadlift,deadlift,0.92,0.0,0.08
+베이스라인,0,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.009,0.0,0.991
+베이스라인,0,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,0,squat_clean_21,52,26.0,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,0,squat_clean_21,53,26.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,0,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,2,1.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,3,1.5,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,0,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.012,0.0,0.988
+베이스라인,0,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,0,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,9,4.5,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+베이스라인,0,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,0.981,0.0,0.018
+베이스라인,0,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,14,7.0,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,0,squat_clean_22,15,7.5,squat_clean,squat_clean,squat_clean,0.123,0.0,0.877
+베이스라인,0,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+베이스라인,0,squat_clean_22,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,0,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,19,9.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+베이스라인,0,squat_clean_22,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,21,10.5,squat_clean,squat_clean,squat_clean,0.004,0.0,0.996
+베이스라인,0,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,0.979,0.0,0.02
+베이스라인,0,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,28,14.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,squat_clean_22,29,14.5,squat_clean,squat_clean,squat_clean,0.427,0.0,0.573
+베이스라인,0,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.013,0.0,0.987
+베이스라인,0,squat_clean_22,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,34,17.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,35,17.5,squat_clean,squat_clean,squat_clean,0.159,0.001,0.84
+베이스라인,0,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,0,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,0,squat_clean_22,39,19.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,squat_clean_22,40,20.0,squat_clean,squat_clean,squat_clean,0.084,0.0,0.916
+베이스라인,0,squat_clean_22,41,20.5,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+베이스라인,0,squat_clean_22,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,44,22.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,45,22.5,squat_clean,squat_clean,squat_clean,0.065,0.001,0.934
+베이스라인,0,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,0.965,0.0,0.035
+베이스라인,0,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,0,squat_clean_22,48,24.0,squat_clean,deadlift,deadlift,0.995,0.0,0.005
+베이스라인,0,squat_clean_22,49,24.5,squat_clean,squat_clean,squat_clean,0.057,0.0,0.943
+베이스라인,0,squat_clean_22,50,25.0,squat_clean,squat_clean,squat_clean,0.008,0.0,0.992
+베이스라인,0,squat_clean_22,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,52,26.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,0,squat_clean_22,53,26.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,deadlift_21,0,0.0,deadlift,lunge,lunge,0.1,0.9,0.0
+베이스라인,1,deadlift_21,1,0.5,deadlift,deadlift,deadlift,0.514,0.486,0.0
+베이스라인,1,deadlift_21,2,1.0,deadlift,deadlift,deadlift,0.993,0.007,0.0
+베이스라인,1,deadlift_21,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,7,3.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_21,8,4.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_21,9,4.5,deadlift,deadlift,deadlift,0.962,0.037,0.001
+베이스라인,1,deadlift_21,10,5.0,deadlift,lunge,lunge,0.007,0.993,0.0
+베이스라인,1,deadlift_21,11,5.5,deadlift,lunge,lunge,0.002,0.998,0.0
+베이스라인,1,deadlift_21,12,6.0,deadlift,lunge,lunge,0.004,0.996,0.0
+베이스라인,1,deadlift_21,13,6.5,deadlift,lunge,lunge,0.004,0.996,0.0
+베이스라인,1,deadlift_21,14,7.0,deadlift,lunge,lunge,0.007,0.993,0.0
+베이스라인,1,deadlift_21,15,7.5,deadlift,deadlift,deadlift,0.846,0.154,0.0
+베이스라인,1,deadlift_21,16,8.0,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,deadlift_21,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,18,9.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_21,19,9.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_21,20,10.0,deadlift,deadlift,deadlift,0.997,0.0,0.002
+베이스라인,1,deadlift_21,21,10.5,deadlift,lunge,lunge,0.139,0.86,0.001
+베이스라인,1,deadlift_21,22,11.0,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,1,deadlift_21,23,11.5,deadlift,lunge,lunge,0.002,0.998,0.0
+베이스라인,1,deadlift_21,24,12.0,deadlift,deadlift,deadlift,0.647,0.352,0.0
+베이스라인,1,deadlift_21,25,12.5,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,deadlift_21,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,27,13.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_21,28,14.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,deadlift_21,29,14.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,deadlift_21,30,15.0,deadlift,deadlift,deadlift,0.873,0.124,0.003
+베이스라인,1,deadlift_21,31,15.5,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,1,deadlift_21,32,16.0,deadlift,lunge,lunge,0.002,0.998,0.0
+베이스라인,1,deadlift_21,33,16.5,deadlift,deadlift,deadlift,0.8,0.199,0.0
+베이스라인,1,deadlift_21,34,17.0,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,deadlift_21,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,36,18.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,deadlift_21,37,18.5,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,1,deadlift_21,38,19.0,deadlift,deadlift,deadlift,0.923,0.075,0.002
+베이스라인,1,deadlift_21,39,19.5,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,1,deadlift_21,40,20.0,deadlift,lunge,lunge,0.044,0.956,0.0
+베이스라인,1,deadlift_21,41,20.5,deadlift,deadlift,deadlift,0.998,0.002,0.0
+베이스라인,1,deadlift_21,42,21.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_21,43,21.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_21,44,22.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_21,45,22.5,deadlift,deadlift,deadlift,0.997,0.001,0.002
+베이스라인,1,deadlift_21,46,23.0,deadlift,lunge,lunge,0.026,0.974,0.0
+베이스라인,1,deadlift_21,47,23.5,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,1,deadlift_21,48,24.0,deadlift,lunge,lunge,0.214,0.786,0.0
+베이스라인,1,deadlift_21,49,24.5,deadlift,deadlift,deadlift,0.999,0.001,0.0
+베이스라인,1,deadlift_21,50,25.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,5,2.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,deadlift_22,6,3.0,deadlift,deadlift,deadlift,0.998,0.001,0.001
+베이스라인,1,deadlift_22,7,3.5,deadlift,deadlift,deadlift,0.992,0.007,0.001
+베이스라인,1,deadlift_22,8,4.0,deadlift,deadlift,deadlift,0.996,0.003,0.0
+베이스라인,1,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,14,7.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_22,15,7.5,deadlift,deadlift,deadlift,0.997,0.002,0.001
+베이스라인,1,deadlift_22,16,8.0,deadlift,deadlift,deadlift,0.987,0.011,0.002
+베이스라인,1,deadlift_22,17,8.5,deadlift,deadlift,deadlift,0.999,0.001,0.0
+베이스라인,1,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,21,10.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,22,11.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,deadlift_22,23,11.5,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,deadlift_22,24,12.0,deadlift,deadlift,deadlift,0.998,0.001,0.001
+베이스라인,1,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,31,15.5,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,deadlift_22,32,16.0,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,deadlift_22,37,18.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,deadlift_22,38,19.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,deadlift_22,39,19.5,deadlift,deadlift,deadlift,0.997,0.001,0.002
+베이스라인,1,deadlift_22,40,20.0,deadlift,deadlift,deadlift,0.999,0.001,0.0
+베이스라인,1,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_21,1,0.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,1,lunge_21,2,1.0,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,1,lunge_21,3,1.5,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,1,lunge_21,4,2.0,lunge,lunge,lunge,0.0,0.996,0.004
+베이스라인,1,lunge_21,5,2.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,1,lunge_21,6,3.0,lunge,lunge,lunge,0.002,0.998,0.001
+베이스라인,1,lunge_21,7,3.5,lunge,lunge,lunge,0.014,0.985,0.001
+베이스라인,1,lunge_21,8,4.0,lunge,lunge,lunge,0.008,0.991,0.001
+베이스라인,1,lunge_21,9,4.5,lunge,lunge,lunge,0.061,0.939,0.0
+베이스라인,1,lunge_21,10,5.0,lunge,lunge,lunge,0.051,0.948,0.001
+베이스라인,1,lunge_21,11,5.5,lunge,lunge,lunge,0.065,0.932,0.003
+베이스라인,1,lunge_21,12,6.0,lunge,lunge,lunge,0.079,0.92,0.001
+베이스라인,1,lunge_21,13,6.5,lunge,lunge,lunge,0.03,0.968,0.002
+베이스라인,1,lunge_21,14,7.0,lunge,lunge,lunge,0.004,0.992,0.004
+베이스라인,1,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_21,17,8.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,1,lunge_21,18,9.0,lunge,lunge,lunge,0.003,0.994,0.003
+베이스라인,1,lunge_21,19,9.5,lunge,lunge,lunge,0.037,0.963,0.001
+베이스라인,1,lunge_21,20,10.0,lunge,lunge,lunge,0.047,0.952,0.001
+베이스라인,1,lunge_21,21,10.5,lunge,lunge,lunge,0.038,0.962,0.0
+베이스라인,1,lunge_21,22,11.0,lunge,lunge,lunge,0.054,0.944,0.002
+베이스라인,1,lunge_21,23,11.5,lunge,lunge,lunge,0.108,0.889,0.003
+베이스라인,1,lunge_21,24,12.0,lunge,lunge,lunge,0.069,0.929,0.001
+베이스라인,1,lunge_21,25,12.5,lunge,lunge,lunge,0.119,0.88,0.002
+베이스라인,1,lunge_21,26,13.0,lunge,lunge,lunge,0.018,0.969,0.013
+베이스라인,1,lunge_21,27,13.5,lunge,lunge,lunge,0.0,0.999,0.0
+베이스라인,1,lunge_21,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_21,29,14.5,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,1,lunge_21,30,15.0,lunge,lunge,lunge,0.007,0.988,0.005
+베이스라인,1,lunge_22,0,0.0,lunge,lunge,lunge,0.001,0.988,0.012
+베이스라인,1,lunge_22,1,0.5,lunge,lunge,lunge,0.0,0.996,0.004
+베이스라인,1,lunge_22,2,1.0,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,1,lunge_22,3,1.5,lunge,lunge,lunge,0.0,0.998,0.001
+베이스라인,1,lunge_22,4,2.0,lunge,lunge,lunge,0.0,0.989,0.011
+베이스라인,1,lunge_22,5,2.5,lunge,lunge,lunge,0.0,0.984,0.016
+베이스라인,1,lunge_22,6,3.0,lunge,lunge,lunge,0.001,0.976,0.024
+베이스라인,1,lunge_22,7,3.5,lunge,lunge,lunge,0.004,0.951,0.045
+베이스라인,1,lunge_22,8,4.0,lunge,lunge,lunge,0.052,0.878,0.069
+베이스라인,1,lunge_22,9,4.5,lunge,lunge,lunge,0.117,0.86,0.022
+베이스라인,1,lunge_22,10,5.0,lunge,lunge,lunge,0.059,0.682,0.26
+베이스라인,1,lunge_22,11,5.5,lunge,squat_clean,squat_clean,0.066,0.434,0.5
+베이스라인,1,lunge_22,12,6.0,lunge,lunge,lunge,0.172,0.777,0.052
+베이스라인,1,lunge_22,13,6.5,lunge,lunge,lunge,0.039,0.931,0.03
+베이스라인,1,lunge_22,14,7.0,lunge,lunge,lunge,0.006,0.918,0.076
+베이스라인,1,lunge_22,15,7.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,1,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_22,17,8.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,1,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_22,20,10.0,lunge,lunge,lunge,0.001,0.98,0.019
+베이스라인,1,lunge_22,21,10.5,lunge,lunge,lunge,0.109,0.714,0.177
+베이스라인,1,lunge_22,22,11.0,lunge,lunge,lunge,0.197,0.767,0.036
+베이스라인,1,lunge_22,23,11.5,lunge,lunge,lunge,0.101,0.511,0.388
+베이스라인,1,lunge_22,24,12.0,lunge,deadlift,deadlift,0.486,0.478,0.036
+베이스라인,1,lunge_22,25,12.5,lunge,lunge,lunge,0.438,0.523,0.039
+베이스라인,1,lunge_22,26,13.0,lunge,lunge,lunge,0.003,0.991,0.006
+베이스라인,1,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,1,lunge_22,29,14.5,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,1,lunge_22,30,15.0,lunge,lunge,lunge,0.008,0.988,0.005
+베이스라인,1,squat_clean_21,0,0.0,squat_clean,lunge,lunge,0.098,0.901,0.0
+베이스라인,1,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,0.99,0.009,0.0
+베이스라인,1,squat_clean_21,2,1.0,squat_clean,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,squat_clean_21,3,1.5,squat_clean,deadlift,deadlift,0.998,0.0,0.001
+베이스라인,1,squat_clean_21,4,2.0,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,1,squat_clean_21,5,2.5,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,squat_clean_21,6,3.0,squat_clean,deadlift,deadlift,0.995,0.0,0.005
+베이스라인,1,squat_clean_21,7,3.5,squat_clean,deadlift,deadlift,0.968,0.0,0.032
+베이스라인,1,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.028,0.006,0.966
+베이스라인,1,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.024,0.975
+베이스라인,1,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,1,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,1,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.0,0.015,0.985
+베이스라인,1,squat_clean_21,13,6.5,squat_clean,lunge,lunge,0.001,0.674,0.324
+베이스라인,1,squat_clean_21,14,7.0,squat_clean,lunge,lunge,0.072,0.91,0.018
+베이스라인,1,squat_clean_21,15,7.5,squat_clean,deadlift,deadlift,0.99,0.007,0.003
+베이스라인,1,squat_clean_21,16,8.0,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,1,squat_clean_21,17,8.5,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,1,squat_clean_21,18,9.0,squat_clean,deadlift,deadlift,0.989,0.0,0.011
+베이스라인,1,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.467,0.0,0.533
+베이스라인,1,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.002,0.012,0.986
+베이스라인,1,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.001,0.015,0.983
+베이스라인,1,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+베이스라인,1,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,1,squat_clean_21,24,12.0,squat_clean,squat_clean,squat_clean,0.0,0.073,0.927
+베이스라인,1,squat_clean_21,25,12.5,squat_clean,lunge,lunge,0.091,0.812,0.097
+베이스라인,1,squat_clean_21,26,13.0,squat_clean,deadlift,deadlift,0.982,0.012,0.005
+베이스라인,1,squat_clean_21,27,13.5,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,squat_clean_21,28,14.0,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,squat_clean_21,29,14.5,squat_clean,deadlift,deadlift,0.754,0.0,0.246
+베이스라인,1,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.01,0.003,0.987
+베이스라인,1,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.025,0.975
+베이스라인,1,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,1,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.003,0.997
+베이스라인,1,squat_clean_21,34,17.0,squat_clean,squat_clean,squat_clean,0.002,0.348,0.65
+베이스라인,1,squat_clean_21,35,17.5,squat_clean,deadlift,deadlift,0.567,0.39,0.044
+베이스라인,1,squat_clean_21,36,18.0,squat_clean,deadlift,deadlift,0.998,0.001,0.001
+베이스라인,1,squat_clean_21,37,18.5,squat_clean,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,1,squat_clean_21,38,19.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,squat_clean_21,39,19.5,squat_clean,deadlift,deadlift,0.744,0.0,0.255
+베이스라인,1,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.026,0.004,0.969
+베이스라인,1,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.018,0.982
+베이스라인,1,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,1,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,1,squat_clean_21,44,22.0,squat_clean,squat_clean,squat_clean,0.0,0.05,0.95
+베이스라인,1,squat_clean_21,45,22.5,squat_clean,lunge,lunge,0.011,0.931,0.058
+베이스라인,1,squat_clean_21,46,23.0,squat_clean,deadlift,deadlift,0.892,0.097,0.011
+베이스라인,1,squat_clean_21,47,23.5,squat_clean,deadlift,deadlift,0.998,0.001,0.001
+베이스라인,1,squat_clean_21,48,24.0,squat_clean,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,1,squat_clean_21,49,24.5,squat_clean,deadlift,deadlift,0.95,0.0,0.05
+베이스라인,1,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.032,0.0,0.968
+베이스라인,1,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.002,0.997
+베이스라인,1,squat_clean_21,52,26.0,squat_clean,squat_clean,squat_clean,0.001,0.001,0.999
+베이스라인,1,squat_clean_21,53,26.5,squat_clean,squat_clean,squat_clean,0.0,0.004,0.996
+베이스라인,1,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,2,1.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,3,1.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.008,0.0,0.991
+베이스라인,1,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,9,4.5,squat_clean,squat_clean,squat_clean,0.004,0.001,0.995
+베이스라인,1,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,0.99,0.0,0.01
+베이스라인,1,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,14,7.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,squat_clean_22,15,7.5,squat_clean,squat_clean,squat_clean,0.162,0.0,0.838
+베이스라인,1,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+베이스라인,1,squat_clean_22,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,1,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,19,9.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,21,10.5,squat_clean,squat_clean,squat_clean,0.005,0.001,0.994
+베이스라인,1,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,0.99,0.0,0.009
+베이스라인,1,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,28,14.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,29,14.5,squat_clean,deadlift,deadlift,0.53,0.0,0.47
+베이스라인,1,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.007,0.0,0.993
+베이스라인,1,squat_clean_22,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,34,17.0,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,1,squat_clean_22,35,17.5,squat_clean,squat_clean,squat_clean,0.265,0.003,0.732
+베이스라인,1,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,1,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,39,19.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,40,20.0,squat_clean,squat_clean,squat_clean,0.087,0.0,0.913
+베이스라인,1,squat_clean_22,41,20.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+베이스라인,1,squat_clean_22,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,44,22.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,45,22.5,squat_clean,squat_clean,squat_clean,0.104,0.001,0.895
+베이스라인,1,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,0.984,0.0,0.016
+베이스라인,1,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,1,squat_clean_22,48,24.0,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,1,squat_clean_22,49,24.5,squat_clean,squat_clean,squat_clean,0.058,0.0,0.942
+베이스라인,1,squat_clean_22,50,25.0,squat_clean,squat_clean,squat_clean,0.006,0.0,0.994
+베이스라인,1,squat_clean_22,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,52,26.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,1,squat_clean_22,53,26.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,deadlift_21,0,0.0,deadlift,lunge,lunge,0.086,0.913,0.0
+베이스라인,2,deadlift_21,1,0.5,deadlift,deadlift,deadlift,0.524,0.476,0.001
+베이스라인,2,deadlift_21,2,1.0,deadlift,deadlift,deadlift,0.996,0.003,0.0
+베이스라인,2,deadlift_21,3,1.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_21,4,2.0,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,2,deadlift_21,5,2.5,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,2,deadlift_21,6,3.0,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,2,deadlift_21,7,3.5,deadlift,deadlift,deadlift,0.995,0.0,0.005
+베이스라인,2,deadlift_21,8,4.0,deadlift,deadlift,deadlift,0.994,0.0,0.005
+베이스라인,2,deadlift_21,9,4.5,deadlift,deadlift,deadlift,0.947,0.051,0.002
+베이스라인,2,deadlift_21,10,5.0,deadlift,lunge,lunge,0.004,0.996,0.0
+베이스라인,2,deadlift_21,11,5.5,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,2,deadlift_21,12,6.0,deadlift,lunge,lunge,0.003,0.997,0.0
+베이스라인,2,deadlift_21,13,6.5,deadlift,lunge,lunge,0.003,0.997,0.0
+베이스라인,2,deadlift_21,14,7.0,deadlift,lunge,lunge,0.004,0.996,0.0
+베이스라인,2,deadlift_21,15,7.5,deadlift,deadlift,deadlift,0.881,0.119,0.001
+베이스라인,2,deadlift_21,16,8.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,2,deadlift_21,17,8.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,2,deadlift_21,18,9.0,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,2,deadlift_21,19,9.5,deadlift,deadlift,deadlift,0.993,0.0,0.007
+베이스라인,2,deadlift_21,20,10.0,deadlift,deadlift,deadlift,0.993,0.001,0.007
+베이스라인,2,deadlift_21,21,10.5,deadlift,lunge,lunge,0.054,0.946,0.0
+베이스라인,2,deadlift_21,22,11.0,deadlift,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,deadlift_21,23,11.5,deadlift,lunge,lunge,0.002,0.998,0.0
+베이스라인,2,deadlift_21,24,12.0,deadlift,deadlift,deadlift,0.7,0.299,0.0
+베이스라인,2,deadlift_21,25,12.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_21,26,13.0,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,2,deadlift_21,27,13.5,deadlift,deadlift,deadlift,0.992,0.0,0.008
+베이스라인,2,deadlift_21,28,14.0,deadlift,deadlift,deadlift,0.991,0.0,0.009
+베이스라인,2,deadlift_21,29,14.5,deadlift,deadlift,deadlift,0.99,0.0,0.01
+베이스라인,2,deadlift_21,30,15.0,deadlift,deadlift,deadlift,0.716,0.278,0.005
+베이스라인,2,deadlift_21,31,15.5,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,2,deadlift_21,32,16.0,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,2,deadlift_21,33,16.5,deadlift,deadlift,deadlift,0.9,0.1,0.0
+베이스라인,2,deadlift_21,34,17.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,2,deadlift_21,35,17.5,deadlift,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,2,deadlift_21,36,18.0,deadlift,deadlift,deadlift,0.992,0.0,0.008
+베이스라인,2,deadlift_21,37,18.5,deadlift,deadlift,deadlift,0.987,0.0,0.013
+베이스라인,2,deadlift_21,38,19.0,deadlift,deadlift,deadlift,0.851,0.146,0.003
+베이스라인,2,deadlift_21,39,19.5,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,2,deadlift_21,40,20.0,deadlift,lunge,lunge,0.038,0.962,0.0
+베이스라인,2,deadlift_21,41,20.5,deadlift,deadlift,deadlift,0.999,0.001,0.0
+베이스라인,2,deadlift_21,42,21.0,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,2,deadlift_21,43,21.5,deadlift,deadlift,deadlift,0.992,0.0,0.008
+베이스라인,2,deadlift_21,44,22.0,deadlift,deadlift,deadlift,0.991,0.0,0.009
+베이스라인,2,deadlift_21,45,22.5,deadlift,deadlift,deadlift,0.993,0.002,0.005
+베이스라인,2,deadlift_21,46,23.0,deadlift,lunge,lunge,0.013,0.987,0.0
+베이스라인,2,deadlift_21,47,23.5,deadlift,lunge,lunge,0.001,0.999,0.0
+베이스라인,2,deadlift_21,48,24.0,deadlift,lunge,lunge,0.242,0.758,0.0
+베이스라인,2,deadlift_21,49,24.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_21,50,25.0,deadlift,deadlift,deadlift,0.991,0.0,0.009
+베이스라인,2,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,5,2.5,deadlift,deadlift,deadlift,0.997,0.0,0.002
+베이스라인,2,deadlift_22,6,3.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_22,7,3.5,deadlift,deadlift,deadlift,0.996,0.003,0.0
+베이스라인,2,deadlift_22,8,4.0,deadlift,deadlift,deadlift,0.998,0.002,0.0
+베이스라인,2,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,13,6.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_22,14,7.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_22,15,7.5,deadlift,deadlift,deadlift,0.998,0.001,0.001
+베이스라인,2,deadlift_22,16,8.0,deadlift,deadlift,deadlift,0.994,0.006,0.001
+베이스라인,2,deadlift_22,17,8.5,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,2,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,21,10.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_22,22,11.0,deadlift,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,2,deadlift_22,23,11.5,deadlift,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,deadlift_22,24,12.0,deadlift,deadlift,deadlift,0.999,0.001,0.001
+베이스라인,2,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,31,15.5,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,2,deadlift_22,32,16.0,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,2,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,deadlift_22,37,18.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+베이스라인,2,deadlift_22,38,19.0,deadlift,deadlift,deadlift,0.996,0.0,0.003
+베이스라인,2,deadlift_22,39,19.5,deadlift,deadlift,deadlift,0.997,0.001,0.002
+베이스라인,2,deadlift_22,40,20.0,deadlift,deadlift,deadlift,0.999,0.0,0.0
+베이스라인,2,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_21,1,0.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,2,lunge_21,2,1.0,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,2,lunge_21,3,1.5,lunge,lunge,lunge,0.0,0.989,0.01
+베이스라인,2,lunge_21,4,2.0,lunge,lunge,lunge,0.0,0.985,0.015
+베이스라인,2,lunge_21,5,2.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,2,lunge_21,6,3.0,lunge,lunge,lunge,0.002,0.998,0.001
+베이스라인,2,lunge_21,7,3.5,lunge,lunge,lunge,0.03,0.969,0.001
+베이스라인,2,lunge_21,8,4.0,lunge,lunge,lunge,0.017,0.982,0.001
+베이스라인,2,lunge_21,9,4.5,lunge,lunge,lunge,0.096,0.903,0.001
+베이스라인,2,lunge_21,10,5.0,lunge,lunge,lunge,0.127,0.871,0.002
+베이스라인,2,lunge_21,11,5.5,lunge,lunge,lunge,0.086,0.91,0.004
+베이스라인,2,lunge_21,12,6.0,lunge,lunge,lunge,0.106,0.893,0.001
+베이스라인,2,lunge_21,13,6.5,lunge,lunge,lunge,0.056,0.941,0.003
+베이스라인,2,lunge_21,14,7.0,lunge,lunge,lunge,0.004,0.991,0.005
+베이스라인,2,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_21,17,8.5,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,2,lunge_21,18,9.0,lunge,lunge,lunge,0.004,0.993,0.004
+베이스라인,2,lunge_21,19,9.5,lunge,lunge,lunge,0.067,0.931,0.001
+베이스라인,2,lunge_21,20,10.0,lunge,lunge,lunge,0.088,0.911,0.001
+베이스라인,2,lunge_21,21,10.5,lunge,lunge,lunge,0.095,0.904,0.0
+베이스라인,2,lunge_21,22,11.0,lunge,lunge,lunge,0.065,0.932,0.003
+베이스라인,2,lunge_21,23,11.5,lunge,lunge,lunge,0.105,0.892,0.003
+베이스라인,2,lunge_21,24,12.0,lunge,lunge,lunge,0.09,0.909,0.002
+베이스라인,2,lunge_21,25,12.5,lunge,lunge,lunge,0.231,0.766,0.003
+베이스라인,2,lunge_21,26,13.0,lunge,lunge,lunge,0.018,0.961,0.021
+베이스라인,2,lunge_21,27,13.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,2,lunge_21,28,14.0,lunge,lunge,lunge,0.0,0.999,0.0
+베이스라인,2,lunge_21,29,14.5,lunge,lunge,lunge,0.0,0.996,0.004
+베이스라인,2,lunge_21,30,15.0,lunge,lunge,lunge,0.007,0.987,0.006
+베이스라인,2,lunge_22,0,0.0,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,2,lunge_22,1,0.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,2,lunge_22,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,4,2.0,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,2,lunge_22,5,2.5,lunge,lunge,lunge,0.0,0.998,0.002
+베이스라인,2,lunge_22,6,3.0,lunge,lunge,lunge,0.0,0.997,0.003
+베이스라인,2,lunge_22,7,3.5,lunge,lunge,lunge,0.001,0.994,0.005
+베이스라인,2,lunge_22,8,4.0,lunge,lunge,lunge,0.036,0.953,0.011
+베이스라인,2,lunge_22,9,4.5,lunge,lunge,lunge,0.104,0.893,0.003
+베이스라인,2,lunge_22,10,5.0,lunge,lunge,lunge,0.067,0.901,0.032
+베이스라인,2,lunge_22,11,5.5,lunge,lunge,lunge,0.107,0.676,0.217
+베이스라인,2,lunge_22,12,6.0,lunge,lunge,lunge,0.211,0.771,0.018
+베이스라인,2,lunge_22,13,6.5,lunge,lunge,lunge,0.035,0.962,0.004
+베이스라인,2,lunge_22,14,7.0,lunge,lunge,lunge,0.002,0.993,0.005
+베이스라인,2,lunge_22,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,20,10.0,lunge,lunge,lunge,0.0,0.997,0.003
+베이스라인,2,lunge_22,21,10.5,lunge,lunge,lunge,0.086,0.888,0.025
+베이스라인,2,lunge_22,22,11.0,lunge,lunge,lunge,0.205,0.79,0.005
+베이스라인,2,lunge_22,23,11.5,lunge,lunge,lunge,0.155,0.688,0.157
+베이스라인,2,lunge_22,24,12.0,lunge,deadlift,deadlift,0.557,0.435,0.008
+베이스라인,2,lunge_22,25,12.5,lunge,lunge,lunge,0.348,0.646,0.007
+베이스라인,2,lunge_22,26,13.0,lunge,lunge,lunge,0.002,0.996,0.002
+베이스라인,2,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+베이스라인,2,lunge_22,29,14.5,lunge,lunge,lunge,0.0,0.999,0.001
+베이스라인,2,lunge_22,30,15.0,lunge,lunge,lunge,0.004,0.994,0.002
+베이스라인,2,squat_clean_21,0,0.0,squat_clean,lunge,lunge,0.061,0.939,0.0
+베이스라인,2,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,0.994,0.006,0.001
+베이스라인,2,squat_clean_21,2,1.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,squat_clean_21,3,1.5,squat_clean,deadlift,deadlift,0.993,0.0,0.007
+베이스라인,2,squat_clean_21,4,2.0,squat_clean,deadlift,deadlift,0.987,0.0,0.013
+베이스라인,2,squat_clean_21,5,2.5,squat_clean,deadlift,deadlift,0.985,0.0,0.015
+베이스라인,2,squat_clean_21,6,3.0,squat_clean,deadlift,deadlift,0.963,0.0,0.037
+베이스라인,2,squat_clean_21,7,3.5,squat_clean,deadlift,deadlift,0.897,0.0,0.103
+베이스라인,2,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.006,0.006,0.988
+베이스라인,2,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.009,0.991
+베이스라인,2,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,2,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.0,0.014,0.986
+베이스라인,2,squat_clean_21,13,6.5,squat_clean,lunge,lunge,0.001,0.633,0.366
+베이스라인,2,squat_clean_21,14,7.0,squat_clean,lunge,lunge,0.047,0.927,0.026
+베이스라인,2,squat_clean_21,15,7.5,squat_clean,deadlift,deadlift,0.989,0.003,0.009
+베이스라인,2,squat_clean_21,16,8.0,squat_clean,deadlift,deadlift,0.981,0.0,0.019
+베이스라인,2,squat_clean_21,17,8.5,squat_clean,deadlift,deadlift,0.982,0.0,0.018
+베이스라인,2,squat_clean_21,18,9.0,squat_clean,deadlift,deadlift,0.953,0.0,0.047
+베이스라인,2,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.255,0.0,0.744
+베이스라인,2,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.019,0.981
+베이스라인,2,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.0,0.005,0.994
+베이스라인,2,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,2,squat_clean_21,24,12.0,squat_clean,squat_clean,squat_clean,0.0,0.092,0.908
+베이스라인,2,squat_clean_21,25,12.5,squat_clean,lunge,lunge,0.052,0.825,0.122
+베이스라인,2,squat_clean_21,26,13.0,squat_clean,deadlift,deadlift,0.983,0.005,0.012
+베이스라인,2,squat_clean_21,27,13.5,squat_clean,deadlift,deadlift,0.99,0.0,0.01
+베이스라인,2,squat_clean_21,28,14.0,squat_clean,deadlift,deadlift,0.987,0.0,0.013
+베이스라인,2,squat_clean_21,29,14.5,squat_clean,squat_clean,squat_clean,0.42,0.0,0.58
+베이스라인,2,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.002,0.003,0.995
+베이스라인,2,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.011,0.989
+베이스라인,2,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,2,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.003,0.997
+베이스라인,2,squat_clean_21,34,17.0,squat_clean,squat_clean,squat_clean,0.001,0.383,0.616
+베이스라인,2,squat_clean_21,35,17.5,squat_clean,lunge,lunge,0.457,0.457,0.086
+베이스라인,2,squat_clean_21,36,18.0,squat_clean,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,2,squat_clean_21,37,18.5,squat_clean,deadlift,deadlift,0.996,0.0,0.004
+베이스라인,2,squat_clean_21,38,19.0,squat_clean,deadlift,deadlift,0.991,0.0,0.009
+베이스라인,2,squat_clean_21,39,19.5,squat_clean,squat_clean,squat_clean,0.475,0.0,0.525
+베이스라인,2,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.005,0.005,0.99
+베이스라인,2,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.01,0.99
+베이스라인,2,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,2,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.001,0.999
+베이스라인,2,squat_clean_21,44,22.0,squat_clean,squat_clean,squat_clean,0.0,0.044,0.956
+베이스라인,2,squat_clean_21,45,22.5,squat_clean,lunge,lunge,0.007,0.927,0.066
+베이스라인,2,squat_clean_21,46,23.0,squat_clean,deadlift,deadlift,0.899,0.077,0.025
+베이스라인,2,squat_clean_21,47,23.5,squat_clean,deadlift,deadlift,0.994,0.0,0.006
+베이스라인,2,squat_clean_21,48,24.0,squat_clean,deadlift,deadlift,0.976,0.0,0.024
+베이스라인,2,squat_clean_21,49,24.5,squat_clean,deadlift,deadlift,0.838,0.0,0.162
+베이스라인,2,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+베이스라인,2,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.002,0.998
+베이스라인,2,squat_clean_21,52,26.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_21,53,26.5,squat_clean,squat_clean,squat_clean,0.0,0.004,0.996
+베이스라인,2,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,2,1.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,3,1.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.004,0.0,0.996
+베이스라인,2,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,9,4.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+베이스라인,2,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,0.99,0.0,0.01
+베이스라인,2,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,14,7.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,squat_clean_22,15,7.5,squat_clean,squat_clean,squat_clean,0.178,0.0,0.822
+베이스라인,2,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+베이스라인,2,squat_clean_22,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,19,9.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,21,10.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+베이스라인,2,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,0.989,0.0,0.01
+베이스라인,2,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,28,14.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,29,14.5,squat_clean,deadlift,deadlift,0.607,0.0,0.393
+베이스라인,2,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.004,0.0,0.996
+베이스라인,2,squat_clean_22,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,34,17.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,35,17.5,squat_clean,squat_clean,squat_clean,0.166,0.002,0.831
+베이스라인,2,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+베이스라인,2,squat_clean_22,39,19.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,squat_clean_22,40,20.0,squat_clean,squat_clean,squat_clean,0.087,0.0,0.913
+베이스라인,2,squat_clean_22,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,44,22.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,45,22.5,squat_clean,squat_clean,squat_clean,0.068,0.001,0.931
+베이스라인,2,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,0.986,0.0,0.014
+베이스라인,2,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+베이스라인,2,squat_clean_22,48,24.0,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+베이스라인,2,squat_clean_22,49,24.5,squat_clean,squat_clean,squat_clean,0.043,0.0,0.957
+베이스라인,2,squat_clean_22,50,25.0,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+베이스라인,2,squat_clean_22,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,52,26.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+베이스라인,2,squat_clean_22,53,26.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,deadlift_21,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,10,5.0,deadlift,lunge,lunge,0.078,0.922,0.0
+평가 때 최종,0,deadlift_21,11,5.5,deadlift,lunge,lunge,0.024,0.976,0.0
+평가 때 최종,0,deadlift_21,12,6.0,deadlift,lunge,lunge,0.272,0.728,0.0
+평가 때 최종,0,deadlift_21,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,21,10.5,deadlift,deadlift,deadlift,0.998,0.002,0.0
+평가 때 최종,0,deadlift_21,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,38,19.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,39,19.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,40,20.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,41,20.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,42,21.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,43,21.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,44,22.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,45,22.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,46,23.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,47,23.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_21,48,24.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,21,10.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,28,14.0,deadlift,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,0,deadlift_22,29,14.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,0,deadlift_22,30,15.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,0,deadlift_22,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,deadlift_22,38,19.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,0,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_21,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,0,squat_clean_21,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,2,1.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,3,1.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,4,2.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,5,2.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,6,3.0,squat_clean,deadlift,deadlift,0.974,0.0,0.026
+평가 때 최종,0,squat_clean_21,7,3.5,squat_clean,squat_clean,squat_clean,0.134,0.0,0.866
+평가 때 최종,0,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.082,0.006,0.912
+평가 때 최종,0,squat_clean_21,13,6.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,0,squat_clean_21,14,7.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,15,7.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,16,8.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,17,8.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,18,9.0,squat_clean,deadlift,deadlift,0.955,0.0,0.045
+평가 때 최종,0,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.004,0.0,0.996
+평가 때 최종,0,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+평가 때 최종,0,squat_clean_21,24,12.0,squat_clean,deadlift,deadlift,0.985,0.0,0.015
+평가 때 최종,0,squat_clean_21,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,27,13.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,28,14.0,squat_clean,deadlift,deadlift,0.99,0.0,0.01
+평가 때 최종,0,squat_clean_21,29,14.5,squat_clean,squat_clean,squat_clean,0.056,0.0,0.944
+평가 때 최종,0,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.055,0.0,0.945
+평가 때 최종,0,squat_clean_21,34,17.0,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,0,squat_clean_21,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,38,19.0,squat_clean,deadlift,deadlift,0.99,0.0,0.01
+평가 때 최종,0,squat_clean_21,39,19.5,squat_clean,squat_clean,squat_clean,0.091,0.0,0.909
+평가 때 최종,0,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,44,22.0,squat_clean,deadlift,deadlift,0.889,0.0,0.11
+평가 때 최종,0,squat_clean_21,45,22.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,47,23.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_21,48,24.0,squat_clean,deadlift,deadlift,0.994,0.0,0.006
+평가 때 최종,0,squat_clean_21,49,24.5,squat_clean,deadlift,deadlift,0.557,0.0,0.443
+평가 때 최종,0,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,2,1.0,squat_clean,squat_clean,squat_clean,0.012,0.0,0.988
+평가 때 최종,0,squat_clean_22,3,1.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,8,4.0,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+평가 때 최종,0,squat_clean_22,9,4.5,squat_clean,deadlift,deadlift,0.861,0.0,0.139
+평가 때 최종,0,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,0.971,0.0,0.029
+평가 때 최종,0,squat_clean_22,14,7.0,squat_clean,squat_clean,squat_clean,0.004,0.0,0.996
+평가 때 최종,0,squat_clean_22,15,7.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,19,9.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,20,10.0,squat_clean,squat_clean,squat_clean,0.016,0.0,0.984
+평가 때 최종,0,squat_clean_22,21,10.5,squat_clean,deadlift,deadlift,0.975,0.0,0.025
+평가 때 최종,0,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,0.992,0.0,0.008
+평가 때 최종,0,squat_clean_22,28,14.0,squat_clean,squat_clean,squat_clean,0.043,0.0,0.957
+평가 때 최종,0,squat_clean_22,29,14.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,33,16.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+평가 때 최종,0,squat_clean_22,34,17.0,squat_clean,deadlift,deadlift,0.773,0.0,0.227
+평가 때 최종,0,squat_clean_22,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,0.922,0.0,0.078
+평가 때 최종,0,squat_clean_22,39,19.5,squat_clean,squat_clean,squat_clean,0.009,0.0,0.991
+평가 때 최종,0,squat_clean_22,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,44,22.0,squat_clean,squat_clean,squat_clean,0.067,0.0,0.933
+평가 때 최종,0,squat_clean_22,45,22.5,squat_clean,deadlift,deadlift,0.992,0.0,0.008
+평가 때 최종,0,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,0,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.713,0.0,0.287
+평가 때 최종,0,squat_clean_22,48,24.0,squat_clean,squat_clean,squat_clean,0.027,0.0,0.973
+평가 때 최종,0,squat_clean_22,49,24.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,0,squat_clean_22,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,deadlift_21,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,10,5.0,deadlift,lunge,lunge,0.041,0.959,0.0
+평가 때 최종,1,deadlift_21,11,5.5,deadlift,lunge,lunge,0.011,0.989,0.0
+평가 때 최종,1,deadlift_21,12,6.0,deadlift,lunge,lunge,0.154,0.846,0.0
+평가 때 최종,1,deadlift_21,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,21,10.5,deadlift,deadlift,deadlift,0.996,0.004,0.0
+평가 때 최종,1,deadlift_21,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,38,19.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,39,19.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,40,20.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,41,20.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,42,21.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,43,21.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,44,22.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,45,22.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,46,23.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,47,23.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_21,48,24.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,21,10.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,28,14.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,1,deadlift_22,29,14.5,deadlift,deadlift,deadlift,0.997,0.0,0.003
+평가 때 최종,1,deadlift_22,30,15.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,1,deadlift_22,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,deadlift_22,38,19.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,1,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_21,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,1,squat_clean_21,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,2,1.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,3,1.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,4,2.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,5,2.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,6,3.0,squat_clean,deadlift,deadlift,0.993,0.0,0.007
+평가 때 최종,1,squat_clean_21,7,3.5,squat_clean,squat_clean,squat_clean,0.263,0.0,0.737
+평가 때 최종,1,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.047,0.042,0.911
+평가 때 최종,1,squat_clean_21,13,6.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,14,7.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,15,7.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,16,8.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,17,8.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,18,9.0,squat_clean,deadlift,deadlift,0.98,0.0,0.02
+평가 때 최종,1,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.012,0.0,0.988
+평가 때 최종,1,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+평가 때 최종,1,squat_clean_21,24,12.0,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+평가 때 최종,1,squat_clean_21,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,27,13.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,28,14.0,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+평가 때 최종,1,squat_clean_21,29,14.5,squat_clean,squat_clean,squat_clean,0.145,0.0,0.855
+평가 때 최종,1,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.054,0.0,0.945
+평가 때 최종,1,squat_clean_21,34,17.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,38,19.0,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+평가 때 최종,1,squat_clean_21,39,19.5,squat_clean,squat_clean,squat_clean,0.176,0.0,0.824
+평가 때 최종,1,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,44,22.0,squat_clean,deadlift,deadlift,0.96,0.002,0.038
+평가 때 최종,1,squat_clean_21,45,22.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,47,23.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_21,48,24.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,1,squat_clean_21,49,24.5,squat_clean,deadlift,deadlift,0.842,0.0,0.158
+평가 때 최종,1,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,2,1.0,squat_clean,squat_clean,squat_clean,0.014,0.0,0.986
+평가 때 최종,1,squat_clean_22,3,1.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,8,4.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+평가 때 최종,1,squat_clean_22,9,4.5,squat_clean,deadlift,deadlift,0.93,0.0,0.07
+평가 때 최종,1,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,0.989,0.0,0.011
+평가 때 최종,1,squat_clean_22,14,7.0,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+평가 때 최종,1,squat_clean_22,15,7.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,19,9.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,20,10.0,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+평가 때 최종,1,squat_clean_22,21,10.5,squat_clean,deadlift,deadlift,0.989,0.0,0.011
+평가 때 최종,1,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,1,squat_clean_22,28,14.0,squat_clean,squat_clean,squat_clean,0.042,0.0,0.958
+평가 때 최종,1,squat_clean_22,29,14.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,34,17.0,squat_clean,deadlift,deadlift,0.872,0.0,0.128
+평가 때 최종,1,squat_clean_22,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,0.975,0.0,0.025
+평가 때 최종,1,squat_clean_22,39,19.5,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+평가 때 최종,1,squat_clean_22,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,44,22.0,squat_clean,squat_clean,squat_clean,0.086,0.0,0.914
+평가 때 최종,1,squat_clean_22,45,22.5,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,1,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,1,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.858,0.0,0.142
+평가 때 최종,1,squat_clean_22,48,24.0,squat_clean,squat_clean,squat_clean,0.016,0.0,0.984
+평가 때 최종,1,squat_clean_22,49,24.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,1,squat_clean_22,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,deadlift_21,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,10,5.0,deadlift,lunge,lunge,0.021,0.979,0.0
+평가 때 최종,2,deadlift_21,11,5.5,deadlift,lunge,lunge,0.004,0.996,0.0
+평가 때 최종,2,deadlift_21,12,6.0,deadlift,lunge,lunge,0.09,0.91,0.0
+평가 때 최종,2,deadlift_21,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,21,10.5,deadlift,deadlift,deadlift,0.998,0.002,0.0
+평가 때 최종,2,deadlift_21,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,38,19.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,39,19.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,40,20.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,41,20.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,42,21.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,43,21.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,44,22.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,45,22.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,46,23.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,47,23.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_21,48,24.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,21,10.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,28,14.0,deadlift,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,2,deadlift_22,29,14.5,deadlift,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,2,deadlift_22,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,deadlift_22,38,19.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_21,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+평가 때 최종,2,squat_clean_21,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,2,1.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,3,1.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,4,2.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,5,2.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,6,3.0,squat_clean,deadlift,deadlift,0.996,0.0,0.004
+평가 때 최종,2,squat_clean_21,7,3.5,squat_clean,squat_clean,squat_clean,0.206,0.0,0.794
+평가 때 최종,2,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.05,0.054,0.896
+평가 때 최종,2,squat_clean_21,13,6.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,14,7.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,15,7.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,16,8.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,17,8.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,18,9.0,squat_clean,deadlift,deadlift,0.981,0.0,0.019
+평가 때 최종,2,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+평가 때 최종,2,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+평가 때 최종,2,squat_clean_21,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,27,13.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,28,14.0,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,2,squat_clean_21,29,14.5,squat_clean,squat_clean,squat_clean,0.074,0.0,0.926
+평가 때 최종,2,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.102,0.0,0.898
+평가 때 최종,2,squat_clean_21,34,17.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,38,19.0,squat_clean,deadlift,deadlift,0.998,0.0,0.002
+평가 때 최종,2,squat_clean_21,39,19.5,squat_clean,squat_clean,squat_clean,0.133,0.0,0.867
+평가 때 최종,2,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,44,22.0,squat_clean,deadlift,deadlift,0.991,0.001,0.009
+평가 때 최종,2,squat_clean_21,45,22.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,47,23.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_21,48,24.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,2,squat_clean_21,49,24.5,squat_clean,deadlift,deadlift,0.818,0.0,0.182
+평가 때 최종,2,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,2,1.0,squat_clean,squat_clean,squat_clean,0.006,0.0,0.994
+평가 때 최종,2,squat_clean_22,3,1.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,9,4.5,squat_clean,deadlift,deadlift,0.983,0.0,0.017
+평가 때 최종,2,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,0.982,0.0,0.018
+평가 때 최종,2,squat_clean_22,14,7.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,15,7.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,19,9.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,20,10.0,squat_clean,squat_clean,squat_clean,0.004,0.0,0.996
+평가 때 최종,2,squat_clean_22,21,10.5,squat_clean,deadlift,deadlift,0.997,0.0,0.003
+평가 때 최종,2,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,0.993,0.0,0.007
+평가 때 최종,2,squat_clean_22,28,14.0,squat_clean,squat_clean,squat_clean,0.014,0.0,0.986
+평가 때 최종,2,squat_clean_22,29,14.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,34,17.0,squat_clean,deadlift,deadlift,0.947,0.0,0.053
+평가 때 최종,2,squat_clean_22,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,0.937,0.0,0.063
+평가 때 최종,2,squat_clean_22,39,19.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+평가 때 최종,2,squat_clean_22,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,44,22.0,squat_clean,squat_clean,squat_clean,0.187,0.0,0.813
+평가 때 최종,2,squat_clean_22,45,22.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+평가 때 최종,2,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+평가 때 최종,2,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.783,0.0,0.217
+평가 때 최종,2,squat_clean_22,48,24.0,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+평가 때 최종,2,squat_clean_22,49,24.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+평가 때 최종,2,squat_clean_22,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,deadlift_21,0,0.0,deadlift,deadlift,deadlift,0.681,0.001,0.318
+최종,0,deadlift_21,1,0.5,deadlift,deadlift,deadlift,0.511,0.0,0.489
+최종,0,deadlift_21,2,1.0,deadlift,squat_clean,squat_clean,0.409,0.0,0.591
+최종,0,deadlift_21,3,1.5,deadlift,squat_clean,squat_clean,0.209,0.0,0.791
+최종,0,deadlift_21,4,2.0,deadlift,squat_clean,squat_clean,0.01,0.0,0.99
+최종,0,deadlift_21,5,2.5,deadlift,squat_clean,squat_clean,0.039,0.0,0.961
+최종,0,deadlift_21,6,3.0,deadlift,squat_clean,squat_clean,0.239,0.0,0.761
+최종,0,deadlift_21,7,3.5,deadlift,squat_clean,squat_clean,0.437,0.002,0.561
+최종,0,deadlift_21,8,4.0,deadlift,deadlift,deadlift,0.437,0.202,0.361
+최종,0,deadlift_21,9,4.5,deadlift,deadlift,deadlift,0.437,0.402,0.161
+최종,0,deadlift_21,10,5.0,deadlift,lunge,lunge,0.398,0.602,0.0
+최종,0,deadlift_21,11,5.5,deadlift,lunge,lunge,0.398,0.602,0.0
+최종,0,deadlift_21,12,6.0,deadlift,lunge,lunge,0.4,0.6,0.0
+최종,0,deadlift_21,13,6.5,deadlift,deadlift,deadlift,0.409,0.4,0.191
+최종,0,deadlift_21,14,7.0,deadlift,deadlift,deadlift,0.409,0.2,0.391
+최종,0,deadlift_21,15,7.5,deadlift,squat_clean,squat_clean,0.409,0.0,0.591
+최종,0,deadlift_21,16,8.0,deadlift,squat_clean,squat_clean,0.209,0.0,0.791
+최종,0,deadlift_21,17,8.5,deadlift,squat_clean,squat_clean,0.208,0.0,0.792
+최종,0,deadlift_21,18,9.0,deadlift,squat_clean,squat_clean,0.399,0.0,0.601
+최종,0,deadlift_21,19,9.5,deadlift,deadlift,deadlift,0.594,0.005,0.401
+최종,0,deadlift_21,20,10.0,deadlift,deadlift,deadlift,0.793,0.006,0.201
+최종,0,deadlift_21,21,10.5,deadlift,deadlift,deadlift,0.993,0.006,0.001
+최종,0,deadlift_21,22,11.0,deadlift,deadlift,deadlift,0.796,0.006,0.198
+최종,0,deadlift_21,23,11.5,deadlift,deadlift,deadlift,0.596,0.006,0.398
+최종,0,deadlift_21,24,12.0,deadlift,squat_clean,squat_clean,0.401,0.001,0.598
+최종,0,deadlift_21,25,12.5,deadlift,squat_clean,squat_clean,0.202,0.0,0.798
+최종,0,deadlift_21,26,13.0,deadlift,squat_clean,squat_clean,0.114,0.0,0.886
+최종,0,deadlift_21,27,13.5,deadlift,squat_clean,squat_clean,0.311,0.0,0.689
+최종,0,deadlift_21,28,14.0,deadlift,deadlift,deadlift,0.511,0.0,0.489
+최종,0,deadlift_21,29,14.5,deadlift,deadlift,deadlift,0.711,0.0,0.289
+최종,0,deadlift_21,30,15.0,deadlift,deadlift,deadlift,0.908,0.0,0.092
+최종,0,deadlift_21,31,15.5,deadlift,deadlift,deadlift,0.797,0.0,0.203
+최종,0,deadlift_21,32,16.0,deadlift,deadlift,deadlift,0.597,0.0,0.403
+최종,0,deadlift_21,33,16.5,deadlift,squat_clean,squat_clean,0.397,0.0,0.603
+최종,0,deadlift_21,34,17.0,deadlift,squat_clean,squat_clean,0.388,0.0,0.612
+최종,0,deadlift_21,35,17.5,deadlift,squat_clean,squat_clean,0.391,0.0,0.609
+최종,0,deadlift_21,36,18.0,deadlift,deadlift,deadlift,0.591,0.0,0.409
+최종,0,deadlift_21,37,18.5,deadlift,deadlift,deadlift,0.791,0.0,0.209
+최종,0,deadlift_21,38,19.0,deadlift,deadlift,deadlift,0.823,0.0,0.177
+최종,0,deadlift_21,39,19.5,deadlift,deadlift,deadlift,0.632,0.0,0.368
+최종,0,deadlift_21,40,20.0,deadlift,squat_clean,squat_clean,0.432,0.0,0.568
+최종,0,deadlift_21,41,20.5,deadlift,squat_clean,squat_clean,0.233,0.0,0.767
+최종,0,deadlift_21,42,21.0,deadlift,squat_clean,squat_clean,0.233,0.0,0.767
+최종,0,deadlift_21,43,21.5,deadlift,squat_clean,squat_clean,0.401,0.0,0.599
+최종,0,deadlift_21,44,22.0,deadlift,deadlift,deadlift,0.601,0.0,0.399
+최종,0,deadlift_21,45,22.5,deadlift,deadlift,deadlift,0.8,0.0,0.2
+최종,0,deadlift_21,46,23.0,deadlift,deadlift,deadlift,0.8,0.0,0.2
+최종,0,deadlift_21,47,23.5,deadlift,deadlift,deadlift,0.75,0.0,0.25
+최종,0,deadlift_21,48,24.0,deadlift,deadlift,squat_clean,0.667,0.0,0.333
+최종,0,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,21,10.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,deadlift_22,38,19.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,0,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_21,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,0,squat_clean_21,0,0.0,squat_clean,deadlift,deadlift,0.767,0.0,0.233
+최종,0,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,0.58,0.0,0.42
+최종,0,squat_clean_21,2,1.0,squat_clean,squat_clean,squat_clean,0.465,0.0,0.535
+최종,0,squat_clean_21,3,1.5,squat_clean,squat_clean,squat_clean,0.265,0.0,0.735
+최종,0,squat_clean_21,4,2.0,squat_clean,squat_clean,squat_clean,0.072,0.0,0.928
+최종,0,squat_clean_21,5,2.5,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+최종,0,squat_clean_21,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.004,0.996
+최종,0,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.002,0.004,0.995
+최종,0,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.002,0.004,0.994
+최종,0,squat_clean_21,13,6.5,squat_clean,squat_clean,squat_clean,0.002,0.004,0.994
+최종,0,squat_clean_21,14,7.0,squat_clean,squat_clean,squat_clean,0.002,0.004,0.994
+최종,0,squat_clean_21,15,7.5,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+최종,0,squat_clean_21,16,8.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,0,squat_clean_21,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+최종,0,squat_clean_21,24,12.0,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+최종,0,squat_clean_21,25,12.5,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+최종,0,squat_clean_21,26,13.0,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+최종,0,squat_clean_21,27,13.5,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+최종,0,squat_clean_21,28,14.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,29,14.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+최종,0,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+최종,0,squat_clean_21,34,17.0,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+최종,0,squat_clean_21,35,17.5,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+최종,0,squat_clean_21,36,18.0,squat_clean,squat_clean,squat_clean,0.002,0.0,0.998
+최종,0,squat_clean_21,37,18.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,0,squat_clean_21,38,19.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,39,19.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.004,0.0,0.995
+최종,0,squat_clean_21,44,22.0,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+최종,0,squat_clean_21,45,22.5,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+최종,0,squat_clean_21,46,23.0,squat_clean,squat_clean,squat_clean,0.005,0.0,0.995
+최종,0,squat_clean_21,47,23.5,squat_clean,squat_clean,squat_clean,0.004,0.0,0.995
+최종,0,squat_clean_21,48,24.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,49,24.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,0,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+최종,0,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,0.973,0.0,0.027
+최종,0,squat_clean_22,2,1.0,squat_clean,deadlift,deadlift,0.778,0.0,0.222
+최종,0,squat_clean_22,3,1.5,squat_clean,deadlift,deadlift,0.578,0.0,0.422
+최종,0,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.378,0.004,0.618
+최종,0,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.179,0.004,0.817
+최종,0,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.2,0.004,0.796
+최종,0,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.4,0.004,0.596
+최종,0,squat_clean_22,8,4.0,squat_clean,deadlift,deadlift,0.6,0.004,0.396
+최종,0,squat_clean_22,9,4.5,squat_clean,deadlift,deadlift,0.8,0.0,0.2
+최종,0,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,0.942,0.0,0.058
+최종,0,squat_clean_22,14,7.0,squat_clean,deadlift,deadlift,0.742,0.0,0.258
+최종,0,squat_clean_22,15,7.5,squat_clean,deadlift,deadlift,0.542,0.197,0.261
+최종,0,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.342,0.248,0.409
+최종,0,squat_clean_22,17,8.5,squat_clean,squat_clean,lunge,0.294,0.251,0.455
+최종,0,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.352,0.251,0.397
+최종,0,squat_clean_22,19,9.5,squat_clean,deadlift,deadlift,0.552,0.251,0.197
+최종,0,squat_clean_22,20,10.0,squat_clean,deadlift,deadlift,0.752,0.054,0.194
+최종,0,squat_clean_22,21,10.5,squat_clean,deadlift,deadlift,0.952,0.002,0.046
+최종,0,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,0.932,0.0,0.068
+최종,0,squat_clean_22,28,14.0,squat_clean,deadlift,deadlift,0.732,0.0,0.268
+최종,0,squat_clean_22,29,14.5,squat_clean,deadlift,deadlift,0.532,0.198,0.27
+최종,0,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.336,0.312,0.351
+최종,0,squat_clean_22,31,15.5,squat_clean,squat_clean,lunge,0.336,0.312,0.351
+최종,0,squat_clean_22,32,16.0,squat_clean,deadlift,lunge,0.405,0.312,0.283
+최종,0,squat_clean_22,33,16.5,squat_clean,deadlift,deadlift,0.604,0.312,0.083
+최종,0,squat_clean_22,34,17.0,squat_clean,deadlift,deadlift,0.804,0.114,0.082
+최종,0,squat_clean_22,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,0.906,0.0,0.094
+최종,0,squat_clean_22,39,19.5,squat_clean,deadlift,deadlift,0.707,0.0,0.292
+최종,0,squat_clean_22,40,20.0,squat_clean,deadlift,deadlift,0.507,0.2,0.292
+최종,0,squat_clean_22,41,20.5,squat_clean,deadlift,squat_clean,0.507,0.2,0.293
+최종,0,squat_clean_22,42,21.0,squat_clean,deadlift,lunge,0.507,0.2,0.293
+최종,0,squat_clean_22,43,21.5,squat_clean,deadlift,deadlift,0.601,0.2,0.198
+최종,0,squat_clean_22,44,22.0,squat_clean,deadlift,deadlift,0.8,0.2,0.0
+최종,0,squat_clean_22,45,22.5,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+최종,0,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,0,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.945,0.0,0.055
+최종,0,squat_clean_22,48,24.0,squat_clean,deadlift,deadlift,0.745,0.0,0.255
+최종,0,squat_clean_22,49,24.5,squat_clean,deadlift,deadlift,0.546,0.199,0.255
+최종,0,squat_clean_22,50,25.0,squat_clean,deadlift,squat_clean,0.432,0.249,0.319
+최종,0,squat_clean_22,51,25.5,squat_clean,squat_clean,lunge,0.243,0.332,0.425
+최종,1,deadlift_21,0,0.0,deadlift,deadlift,deadlift,0.667,0.0,0.333
+최종,1,deadlift_21,1,0.5,deadlift,deadlift,deadlift,0.5,0.0,0.5
+최종,1,deadlift_21,2,1.0,deadlift,squat_clean,squat_clean,0.4,0.0,0.6
+최종,1,deadlift_21,3,1.5,deadlift,squat_clean,squat_clean,0.2,0.0,0.8
+최종,1,deadlift_21,4,2.0,deadlift,squat_clean,squat_clean,0.002,0.0,0.998
+최종,1,deadlift_21,5,2.5,deadlift,squat_clean,squat_clean,0.029,0.0,0.971
+최종,1,deadlift_21,6,3.0,deadlift,squat_clean,squat_clean,0.225,0.0,0.775
+최종,1,deadlift_21,7,3.5,deadlift,squat_clean,squat_clean,0.421,0.003,0.576
+최종,1,deadlift_21,8,4.0,deadlift,deadlift,deadlift,0.421,0.203,0.376
+최종,1,deadlift_21,9,4.5,deadlift,deadlift,deadlift,0.421,0.403,0.176
+최종,1,deadlift_21,10,5.0,deadlift,lunge,lunge,0.393,0.602,0.005
+최종,1,deadlift_21,11,5.5,deadlift,lunge,lunge,0.397,0.602,0.001
+최종,1,deadlift_21,12,6.0,deadlift,lunge,lunge,0.4,0.6,0.0
+최종,1,deadlift_21,13,6.5,deadlift,deadlift,deadlift,0.4,0.4,0.2
+최종,1,deadlift_21,14,7.0,deadlift,deadlift,deadlift,0.4,0.2,0.4
+최종,1,deadlift_21,15,7.5,deadlift,squat_clean,squat_clean,0.4,0.0,0.6
+최종,1,deadlift_21,16,8.0,deadlift,squat_clean,squat_clean,0.2,0.0,0.8
+최종,1,deadlift_21,17,8.5,deadlift,squat_clean,squat_clean,0.191,0.0,0.809
+최종,1,deadlift_21,18,9.0,deadlift,squat_clean,squat_clean,0.39,0.0,0.61
+최종,1,deadlift_21,19,9.5,deadlift,deadlift,deadlift,0.585,0.005,0.41
+최종,1,deadlift_21,20,10.0,deadlift,deadlift,deadlift,0.784,0.006,0.21
+최종,1,deadlift_21,21,10.5,deadlift,deadlift,deadlift,0.983,0.006,0.011
+최종,1,deadlift_21,22,11.0,deadlift,deadlift,deadlift,0.793,0.006,0.202
+최종,1,deadlift_21,23,11.5,deadlift,deadlift,deadlift,0.593,0.006,0.401
+최종,1,deadlift_21,24,12.0,deadlift,squat_clean,squat_clean,0.399,0.0,0.601
+최종,1,deadlift_21,25,12.5,deadlift,squat_clean,squat_clean,0.199,0.0,0.801
+최종,1,deadlift_21,26,13.0,deadlift,squat_clean,squat_clean,0.048,0.0,0.952
+최종,1,deadlift_21,27,13.5,deadlift,squat_clean,squat_clean,0.245,0.0,0.755
+최종,1,deadlift_21,28,14.0,deadlift,squat_clean,squat_clean,0.445,0.0,0.555
+최종,1,deadlift_21,29,14.5,deadlift,deadlift,deadlift,0.644,0.0,0.355
+최종,1,deadlift_21,30,15.0,deadlift,deadlift,deadlift,0.822,0.0,0.177
+최종,1,deadlift_21,31,15.5,deadlift,deadlift,deadlift,0.775,0.0,0.225
+최종,1,deadlift_21,32,16.0,deadlift,deadlift,deadlift,0.577,0.0,0.422
+최종,1,deadlift_21,33,16.5,deadlift,squat_clean,squat_clean,0.378,0.0,0.622
+최종,1,deadlift_21,34,17.0,deadlift,squat_clean,squat_clean,0.341,0.0,0.659
+최종,1,deadlift_21,35,17.5,deadlift,squat_clean,squat_clean,0.363,0.0,0.637
+최종,1,deadlift_21,36,18.0,deadlift,deadlift,deadlift,0.563,0.0,0.437
+최종,1,deadlift_21,37,18.5,deadlift,deadlift,deadlift,0.763,0.0,0.237
+최종,1,deadlift_21,38,19.0,deadlift,deadlift,deadlift,0.766,0.0,0.234
+최종,1,deadlift_21,39,19.5,deadlift,deadlift,deadlift,0.602,0.0,0.398
+최종,1,deadlift_21,40,20.0,deadlift,squat_clean,squat_clean,0.403,0.0,0.597
+최종,1,deadlift_21,41,20.5,deadlift,squat_clean,squat_clean,0.203,0.0,0.797
+최종,1,deadlift_21,42,21.0,deadlift,squat_clean,squat_clean,0.201,0.0,0.799
+최종,1,deadlift_21,43,21.5,deadlift,squat_clean,squat_clean,0.399,0.0,0.601
+최종,1,deadlift_21,44,22.0,deadlift,deadlift,deadlift,0.599,0.0,0.401
+최종,1,deadlift_21,45,22.5,deadlift,deadlift,deadlift,0.797,0.0,0.203
+최종,1,deadlift_21,46,23.0,deadlift,deadlift,deadlift,0.797,0.0,0.203
+최종,1,deadlift_21,47,23.5,deadlift,deadlift,deadlift,0.748,0.0,0.252
+최종,1,deadlift_21,48,24.0,deadlift,deadlift,squat_clean,0.664,0.0,0.336
+최종,1,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,21,10.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,deadlift_22,38,19.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,1,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_21,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,1,squat_clean_21,0,0.0,squat_clean,deadlift,deadlift,0.655,0.0,0.345
+최종,1,squat_clean_21,1,0.5,squat_clean,squat_clean,deadlift,0.491,0.0,0.509
+최종,1,squat_clean_21,2,1.0,squat_clean,squat_clean,squat_clean,0.393,0.0,0.607
+최종,1,squat_clean_21,3,1.5,squat_clean,squat_clean,squat_clean,0.193,0.0,0.807
+최종,1,squat_clean_21,4,2.0,squat_clean,squat_clean,squat_clean,0.011,0.0,0.989
+최종,1,squat_clean_21,5,2.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,6,3.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,7,3.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+최종,1,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+최종,1,squat_clean_21,13,6.5,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+최종,1,squat_clean_21,14,7.0,squat_clean,squat_clean,squat_clean,0.0,0.0,0.999
+최종,1,squat_clean_21,15,7.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,16,8.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,17,8.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,18,9.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,24,12.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,25,12.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,26,13.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,27,13.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,28,14.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,29,14.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,34,17.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,35,17.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,36,18.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,37,18.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,38,19.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,39,19.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,44,22.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,45,22.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,46,23.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,47,23.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,48,24.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,49,24.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,1,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,0.996,0.0,0.004
+최종,1,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,0.984,0.0,0.016
+최종,1,squat_clean_22,2,1.0,squat_clean,deadlift,deadlift,0.787,0.0,0.213
+최종,1,squat_clean_22,3,1.5,squat_clean,deadlift,deadlift,0.587,0.0,0.413
+최종,1,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.387,0.002,0.611
+최종,1,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.191,0.002,0.807
+최종,1,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.201,0.002,0.797
+최종,1,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.401,0.002,0.597
+최종,1,squat_clean_22,8,4.0,squat_clean,deadlift,deadlift,0.601,0.002,0.397
+최종,1,squat_clean_22,9,4.5,squat_clean,deadlift,deadlift,0.801,0.0,0.199
+최종,1,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,0.986,0.0,0.014
+최종,1,squat_clean_22,14,7.0,squat_clean,deadlift,deadlift,0.786,0.0,0.214
+최종,1,squat_clean_22,15,7.5,squat_clean,deadlift,deadlift,0.586,0.199,0.215
+최종,1,squat_clean_22,16,8.0,squat_clean,deadlift,squat_clean,0.386,0.269,0.344
+최종,1,squat_clean_22,17,8.5,squat_clean,deadlift,lunge,0.382,0.273,0.345
+최종,1,squat_clean_22,18,9.0,squat_clean,deadlift,squat_clean,0.396,0.273,0.332
+최종,1,squat_clean_22,19,9.5,squat_clean,deadlift,deadlift,0.596,0.273,0.132
+최종,1,squat_clean_22,20,10.0,squat_clean,deadlift,deadlift,0.796,0.074,0.131
+최종,1,squat_clean_22,21,10.5,squat_clean,deadlift,deadlift,0.996,0.003,0.001
+최종,1,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,0.98,0.0,0.02
+최종,1,squat_clean_22,28,14.0,squat_clean,deadlift,deadlift,0.781,0.0,0.219
+최종,1,squat_clean_22,29,14.5,squat_clean,deadlift,deadlift,0.581,0.2,0.219
+최종,1,squat_clean_22,30,15.0,squat_clean,deadlift,squat_clean,0.394,0.381,0.225
+최종,1,squat_clean_22,31,15.5,squat_clean,deadlift,lunge,0.394,0.381,0.225
+최종,1,squat_clean_22,32,16.0,squat_clean,deadlift,lunge,0.414,0.381,0.204
+최종,1,squat_clean_22,33,16.5,squat_clean,deadlift,deadlift,0.613,0.381,0.006
+최종,1,squat_clean_22,34,17.0,squat_clean,deadlift,deadlift,0.813,0.182,0.006
+최종,1,squat_clean_22,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,1,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,0.971,0.0,0.029
+최종,1,squat_clean_22,39,19.5,squat_clean,deadlift,deadlift,0.804,0.008,0.188
+최종,1,squat_clean_22,40,20.0,squat_clean,deadlift,deadlift,0.604,0.208,0.188
+최종,1,squat_clean_22,41,20.5,squat_clean,deadlift,squat_clean,0.604,0.208,0.188
+최종,1,squat_clean_22,42,21.0,squat_clean,deadlift,lunge,0.604,0.208,0.188
+최종,1,squat_clean_22,43,21.5,squat_clean,deadlift,deadlift,0.633,0.208,0.159
+최종,1,squat_clean_22,44,22.0,squat_clean,deadlift,deadlift,0.8,0.2,0.0
+최종,1,squat_clean_22,45,22.5,squat_clean,deadlift,deadlift,0.999,0.0,0.0
+최종,1,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+최종,1,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.968,0.0,0.032
+최종,1,squat_clean_22,48,24.0,squat_clean,deadlift,deadlift,0.769,0.0,0.231
+최종,1,squat_clean_22,49,24.5,squat_clean,deadlift,deadlift,0.569,0.2,0.231
+최종,1,squat_clean_22,50,25.0,squat_clean,deadlift,squat_clean,0.462,0.25,0.288
+최종,1,squat_clean_22,51,25.5,squat_clean,squat_clean,lunge,0.282,0.333,0.384
+최종,2,deadlift_21,0,0.0,deadlift,deadlift,deadlift,0.71,0.001,0.29
+최종,2,deadlift_21,1,0.5,deadlift,deadlift,deadlift,0.532,0.001,0.467
+최종,2,deadlift_21,2,1.0,deadlift,squat_clean,squat_clean,0.426,0.0,0.574
+최종,2,deadlift_21,3,1.5,deadlift,squat_clean,squat_clean,0.226,0.0,0.774
+최종,2,deadlift_21,4,2.0,deadlift,squat_clean,squat_clean,0.027,0.0,0.973
+최종,2,deadlift_21,5,2.5,deadlift,squat_clean,squat_clean,0.124,0.0,0.876
+최종,2,deadlift_21,6,3.0,deadlift,squat_clean,squat_clean,0.323,0.0,0.677
+최종,2,deadlift_21,7,3.5,deadlift,deadlift,deadlift,0.522,0.001,0.477
+최종,2,deadlift_21,8,4.0,deadlift,deadlift,deadlift,0.522,0.201,0.277
+최종,2,deadlift_21,9,4.5,deadlift,deadlift,deadlift,0.522,0.401,0.077
+최종,2,deadlift_21,10,5.0,deadlift,lunge,lunge,0.398,0.601,0.001
+최종,2,deadlift_21,11,5.5,deadlift,lunge,lunge,0.399,0.601,0.0
+최종,2,deadlift_21,12,6.0,deadlift,lunge,lunge,0.4,0.6,0.0
+최종,2,deadlift_21,13,6.5,deadlift,deadlift,deadlift,0.415,0.4,0.185
+최종,2,deadlift_21,14,7.0,deadlift,deadlift,deadlift,0.415,0.2,0.385
+최종,2,deadlift_21,15,7.5,deadlift,squat_clean,squat_clean,0.415,0.0,0.585
+최종,2,deadlift_21,16,8.0,deadlift,squat_clean,squat_clean,0.215,0.0,0.785
+최종,2,deadlift_21,17,8.5,deadlift,squat_clean,squat_clean,0.214,0.0,0.786
+최종,2,deadlift_21,18,9.0,deadlift,squat_clean,squat_clean,0.398,0.0,0.602
+최종,2,deadlift_21,19,9.5,deadlift,deadlift,deadlift,0.587,0.011,0.402
+최종,2,deadlift_21,20,10.0,deadlift,deadlift,deadlift,0.784,0.014,0.202
+최종,2,deadlift_21,21,10.5,deadlift,deadlift,deadlift,0.983,0.014,0.003
+최종,2,deadlift_21,22,11.0,deadlift,deadlift,deadlift,0.789,0.014,0.197
+최종,2,deadlift_21,23,11.5,deadlift,deadlift,deadlift,0.589,0.014,0.396
+최종,2,deadlift_21,24,12.0,deadlift,squat_clean,squat_clean,0.401,0.003,0.596
+최종,2,deadlift_21,25,12.5,deadlift,squat_clean,squat_clean,0.204,0.0,0.796
+최종,2,deadlift_21,26,13.0,deadlift,squat_clean,squat_clean,0.15,0.0,0.85
+최종,2,deadlift_21,27,13.5,deadlift,squat_clean,squat_clean,0.345,0.0,0.654
+최종,2,deadlift_21,28,14.0,deadlift,deadlift,deadlift,0.545,0.0,0.454
+최종,2,deadlift_21,29,14.5,deadlift,deadlift,deadlift,0.745,0.001,0.255
+최종,2,deadlift_21,30,15.0,deadlift,deadlift,deadlift,0.938,0.001,0.061
+최종,2,deadlift_21,31,15.5,deadlift,deadlift,deadlift,0.793,0.001,0.207
+최종,2,deadlift_21,32,16.0,deadlift,deadlift,deadlift,0.593,0.001,0.406
+최종,2,deadlift_21,33,16.5,deadlift,squat_clean,squat_clean,0.393,0.001,0.606
+최종,2,deadlift_21,34,17.0,deadlift,squat_clean,squat_clean,0.384,0.0,0.616
+최종,2,deadlift_21,35,17.5,deadlift,squat_clean,squat_clean,0.39,0.0,0.61
+최종,2,deadlift_21,36,18.0,deadlift,deadlift,deadlift,0.59,0.0,0.41
+최종,2,deadlift_21,37,18.5,deadlift,deadlift,deadlift,0.79,0.0,0.21
+최종,2,deadlift_21,38,19.0,deadlift,deadlift,deadlift,0.827,0.0,0.173
+최종,2,deadlift_21,39,19.5,deadlift,deadlift,deadlift,0.637,0.0,0.363
+최종,2,deadlift_21,40,20.0,deadlift,squat_clean,squat_clean,0.437,0.0,0.563
+최종,2,deadlift_21,41,20.5,deadlift,squat_clean,squat_clean,0.24,0.0,0.76
+최종,2,deadlift_21,42,21.0,deadlift,squat_clean,squat_clean,0.24,0.0,0.76
+최종,2,deadlift_21,43,21.5,deadlift,squat_clean,squat_clean,0.402,0.0,0.598
+최종,2,deadlift_21,44,22.0,deadlift,deadlift,deadlift,0.602,0.0,0.398
+최종,2,deadlift_21,45,22.5,deadlift,deadlift,deadlift,0.801,0.0,0.199
+최종,2,deadlift_21,46,23.0,deadlift,deadlift,deadlift,0.8,0.0,0.2
+최종,2,deadlift_21,47,23.5,deadlift,deadlift,deadlift,0.75,0.0,0.25
+최종,2,deadlift_21,48,24.0,deadlift,deadlift,squat_clean,0.667,0.0,0.333
+최종,2,deadlift_22,0,0.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,1,0.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,2,1.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,3,1.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,4,2.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,5,2.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,6,3.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,7,3.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,8,4.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,9,4.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,10,5.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,11,5.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,12,6.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,13,6.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,14,7.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,15,7.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,16,8.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,17,8.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,18,9.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,19,9.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,20,10.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,21,10.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,22,11.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,23,11.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,24,12.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,25,12.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,26,13.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,27,13.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,28,14.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,29,14.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,30,15.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,31,15.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,32,16.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,33,16.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,34,17.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,35,17.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,36,18.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,37,18.5,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,deadlift_22,38,19.0,deadlift,deadlift,deadlift,1.0,0.0,0.0
+최종,2,lunge_21,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_21,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,0,0.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,1,0.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,2,1.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,3,1.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,4,2.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,5,2.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,6,3.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,7,3.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,8,4.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,9,4.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,10,5.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,11,5.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,12,6.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,13,6.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,14,7.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,15,7.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,16,8.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,17,8.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,18,9.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,19,9.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,20,10.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,21,10.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,22,11.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,23,11.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,24,12.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,25,12.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,26,13.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,27,13.5,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,lunge_22,28,14.0,lunge,lunge,lunge,0.0,1.0,0.0
+최종,2,squat_clean_21,0,0.0,squat_clean,deadlift,deadlift,0.827,0.0,0.173
+최종,2,squat_clean_21,1,0.5,squat_clean,deadlift,deadlift,0.628,0.0,0.372
+최종,2,squat_clean_21,2,1.0,squat_clean,deadlift,deadlift,0.503,0.0,0.497
+최종,2,squat_clean_21,3,1.5,squat_clean,squat_clean,squat_clean,0.304,0.0,0.696
+최종,2,squat_clean_21,4,2.0,squat_clean,squat_clean,squat_clean,0.109,0.0,0.891
+최종,2,squat_clean_21,5,2.5,squat_clean,squat_clean,squat_clean,0.008,0.0,0.992
+최종,2,squat_clean_21,6,3.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,7,3.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,8,4.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,9,4.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,10,5.0,squat_clean,squat_clean,squat_clean,0.001,0.033,0.966
+최종,2,squat_clean_21,11,5.5,squat_clean,squat_clean,squat_clean,0.041,0.033,0.926
+최종,2,squat_clean_21,12,6.0,squat_clean,squat_clean,squat_clean,0.044,0.033,0.924
+최종,2,squat_clean_21,13,6.5,squat_clean,squat_clean,squat_clean,0.044,0.033,0.924
+최종,2,squat_clean_21,14,7.0,squat_clean,squat_clean,squat_clean,0.044,0.033,0.924
+최종,2,squat_clean_21,15,7.5,squat_clean,squat_clean,squat_clean,0.042,0.0,0.957
+최종,2,squat_clean_21,16,8.0,squat_clean,squat_clean,squat_clean,0.003,0.0,0.997
+최종,2,squat_clean_21,17,8.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,18,9.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,19,9.5,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,20,10.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,21,10.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,22,11.0,squat_clean,squat_clean,squat_clean,0.029,0.0,0.97
+최종,2,squat_clean_21,23,11.5,squat_clean,squat_clean,squat_clean,0.037,0.0,0.963
+최종,2,squat_clean_21,24,12.0,squat_clean,squat_clean,squat_clean,0.037,0.0,0.963
+최종,2,squat_clean_21,25,12.5,squat_clean,squat_clean,squat_clean,0.037,0.0,0.963
+최종,2,squat_clean_21,26,13.0,squat_clean,squat_clean,squat_clean,0.037,0.0,0.963
+최종,2,squat_clean_21,27,13.5,squat_clean,squat_clean,squat_clean,0.008,0.0,0.992
+최종,2,squat_clean_21,28,14.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,29,14.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,30,15.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,31,15.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,32,16.0,squat_clean,squat_clean,squat_clean,0.042,0.001,0.957
+최종,2,squat_clean_21,33,16.5,squat_clean,squat_clean,squat_clean,0.051,0.001,0.949
+최종,2,squat_clean_21,34,17.0,squat_clean,squat_clean,squat_clean,0.052,0.001,0.948
+최종,2,squat_clean_21,35,17.5,squat_clean,squat_clean,squat_clean,0.052,0.001,0.948
+최종,2,squat_clean_21,36,18.0,squat_clean,squat_clean,squat_clean,0.052,0.0,0.948
+최종,2,squat_clean_21,37,18.5,squat_clean,squat_clean,squat_clean,0.01,0.0,0.99
+최종,2,squat_clean_21,38,19.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,39,19.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,40,20.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,41,20.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,42,21.0,squat_clean,squat_clean,squat_clean,0.004,0.002,0.994
+최종,2,squat_clean_21,43,21.5,squat_clean,squat_clean,squat_clean,0.019,0.002,0.979
+최종,2,squat_clean_21,44,22.0,squat_clean,squat_clean,squat_clean,0.02,0.002,0.978
+최종,2,squat_clean_21,45,22.5,squat_clean,squat_clean,squat_clean,0.02,0.002,0.978
+최종,2,squat_clean_21,46,23.0,squat_clean,squat_clean,squat_clean,0.02,0.002,0.978
+최종,2,squat_clean_21,47,23.5,squat_clean,squat_clean,squat_clean,0.016,0.0,0.984
+최종,2,squat_clean_21,48,24.0,squat_clean,squat_clean,squat_clean,0.001,0.0,0.999
+최종,2,squat_clean_21,49,24.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,50,25.0,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_21,51,25.5,squat_clean,squat_clean,squat_clean,0.0,0.0,1.0
+최종,2,squat_clean_22,0,0.0,squat_clean,deadlift,deadlift,0.999,0.0,0.001
+최종,2,squat_clean_22,1,0.5,squat_clean,deadlift,deadlift,0.933,0.0,0.066
+최종,2,squat_clean_22,2,1.0,squat_clean,deadlift,deadlift,0.747,0.0,0.253
+최종,2,squat_clean_22,3,1.5,squat_clean,deadlift,deadlift,0.547,0.0,0.453
+최종,2,squat_clean_22,4,2.0,squat_clean,squat_clean,squat_clean,0.347,0.0,0.653
+최종,2,squat_clean_22,5,2.5,squat_clean,squat_clean,squat_clean,0.148,0.0,0.852
+최종,2,squat_clean_22,6,3.0,squat_clean,squat_clean,squat_clean,0.201,0.0,0.799
+최종,2,squat_clean_22,7,3.5,squat_clean,squat_clean,squat_clean,0.401,0.0,0.599
+최종,2,squat_clean_22,8,4.0,squat_clean,deadlift,deadlift,0.601,0.0,0.399
+최종,2,squat_clean_22,9,4.5,squat_clean,deadlift,deadlift,0.801,0.0,0.199
+최종,2,squat_clean_22,10,5.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,11,5.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,12,6.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,13,6.5,squat_clean,deadlift,deadlift,0.939,0.0,0.061
+최종,2,squat_clean_22,14,7.0,squat_clean,deadlift,deadlift,0.739,0.0,0.261
+최종,2,squat_clean_22,15,7.5,squat_clean,deadlift,deadlift,0.539,0.099,0.362
+최종,2,squat_clean_22,16,8.0,squat_clean,squat_clean,squat_clean,0.339,0.108,0.553
+최종,2,squat_clean_22,17,8.5,squat_clean,squat_clean,squat_clean,0.33,0.111,0.559
+최종,2,squat_clean_22,18,9.0,squat_clean,squat_clean,squat_clean,0.391,0.111,0.498
+최종,2,squat_clean_22,19,9.5,squat_clean,deadlift,deadlift,0.591,0.111,0.298
+최종,2,squat_clean_22,20,10.0,squat_clean,deadlift,deadlift,0.791,0.012,0.197
+최종,2,squat_clean_22,21,10.5,squat_clean,deadlift,deadlift,0.991,0.003,0.006
+최종,2,squat_clean_22,22,11.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,23,11.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,24,12.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,25,12.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,26,13.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,27,13.5,squat_clean,deadlift,deadlift,0.895,0.0,0.105
+최종,2,squat_clean_22,28,14.0,squat_clean,deadlift,deadlift,0.695,0.0,0.304
+최종,2,squat_clean_22,29,14.5,squat_clean,deadlift,squat_clean,0.495,0.129,0.376
+최종,2,squat_clean_22,30,15.0,squat_clean,squat_clean,squat_clean,0.312,0.193,0.495
+최종,2,squat_clean_22,31,15.5,squat_clean,squat_clean,lunge,0.312,0.193,0.495
+최종,2,squat_clean_22,32,16.0,squat_clean,deadlift,squat_clean,0.417,0.193,0.39
+최종,2,squat_clean_22,33,16.5,squat_clean,deadlift,deadlift,0.617,0.193,0.19
+최종,2,squat_clean_22,34,17.0,squat_clean,deadlift,deadlift,0.817,0.064,0.119
+최종,2,squat_clean_22,35,17.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,36,18.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,37,18.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,38,19.0,squat_clean,deadlift,deadlift,0.838,0.0,0.162
+최종,2,squat_clean_22,39,19.5,squat_clean,deadlift,deadlift,0.642,0.003,0.355
+최종,2,squat_clean_22,40,20.0,squat_clean,deadlift,squat_clean,0.442,0.2,0.358
+최종,2,squat_clean_22,41,20.5,squat_clean,deadlift,squat_clean,0.442,0.2,0.358
+최종,2,squat_clean_22,42,21.0,squat_clean,deadlift,lunge,0.443,0.2,0.357
+최종,2,squat_clean_22,43,21.5,squat_clean,deadlift,deadlift,0.605,0.2,0.196
+최종,2,squat_clean_22,44,22.0,squat_clean,deadlift,deadlift,0.8,0.197,0.003
+최종,2,squat_clean_22,45,22.5,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,46,23.0,squat_clean,deadlift,deadlift,1.0,0.0,0.0
+최종,2,squat_clean_22,47,23.5,squat_clean,deadlift,deadlift,0.935,0.0,0.065
+최종,2,squat_clean_22,48,24.0,squat_clean,deadlift,deadlift,0.735,0.0,0.264
+최종,2,squat_clean_22,49,24.5,squat_clean,deadlift,deadlift,0.536,0.154,0.31
+최종,2,squat_clean_22,50,25.0,squat_clean,deadlift,squat_clean,0.42,0.193,0.388
+최종,2,squat_clean_22,51,25.5,squat_clean,squat_clean,lunge,0.227,0.257,0.517

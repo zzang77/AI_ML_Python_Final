@@ -1,0 +1,183 @@
+﻿실험,원본,정답,새 영상,조각 수,조각 정확도,→deadlift,→lunge,→squat_clean,영상을 맞힌 시드 수,보는 방향,도구
+최종 설정,deadlift_01,deadlift,False,19,1.0,1.0,0.0,0.0,3,,
+최종 설정,deadlift_02,deadlift,False,12,1.0,1.0,0.0,0.0,3,,
+최종 설정,squat_clean_09,squat_clean,True,2,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+최종 설정,deadlift_03,deadlift,False,6,0.833,0.833,0.167,0.0,3,,
+최종 설정,deadlift_04,deadlift,False,12,1.0,1.0,0.0,0.0,3,,
+최종 설정,lunge_01,lunge,False,13,1.0,0.0,1.0,0.0,3,,
+최종 설정,lunge_02,lunge,False,14,1.0,0.0,1.0,0.0,3,,
+최종 설정,lunge_03,lunge,False,21,1.0,0.0,1.0,0.0,3,,
+최종 설정,lunge_04,lunge,False,27,0.988,0.0,0.988,0.012,3,,
+최종 설정,squat_clean_01,squat_clean,False,11,1.0,0.0,0.0,1.0,3,,
+최종 설정,squat_clean_02,squat_clean,False,7,1.0,0.0,0.0,1.0,3,,
+최종 설정,squat_clean_03,squat_clean,False,5,1.0,0.0,0.0,1.0,3,,
+최종 설정,squat_clean_13,squat_clean,True,7,0.81,0.19,0.0,0.81,3,정면,바벨
+최종 설정,squat_clean_04,squat_clean,False,12,0.361,0.139,0.5,0.361,1,,
+최종 설정,deadlift_07,deadlift,True,8,0.625,0.625,0.125,0.25,3,대각선 앞,바벨
+최종 설정,deadlift_09,deadlift,True,16,0.479,0.479,0.0,0.521,1,대각선 앞,바벨
+최종 설정,deadlift_11,deadlift,True,10,1.0,1.0,0.0,0.0,3,옆,덤벨
+최종 설정,deadlift_13,deadlift,True,9,1.0,1.0,0.0,0.0,3,옆,바벨
+최종 설정,lunge_07,lunge,True,21,1.0,0.0,1.0,0.0,3,대각선 앞,맨몸
+최종 설정,lunge_09,lunge,True,14,0.429,0.571,0.429,0.0,0,대각선 앞 / 정면,덤벨
+최종 설정,lunge_11,lunge,True,17,0.0,0.0,0.0,1.0,0,옆,맨몸
+최종 설정,lunge_13,lunge,True,19,0.825,0.175,0.825,0.0,3,옆,덤벨
+최종 설정,lunge_15,lunge,True,14,1.0,0.0,1.0,0.0,3,정면,맨몸
+최종 설정,squat_clean_07,squat_clean,True,6,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+최종 설정,squat_clean_11,squat_clean,True,22,0.576,0.424,0.0,0.576,3,대각선 앞,바벨
+최종 설정,squat_clean_15,squat_clean,True,4,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+정면 맞춤을 뺌,deadlift_01,deadlift,False,19,1.0,1.0,0.0,0.0,3,,
+정면 맞춤을 뺌,deadlift_02,deadlift,False,12,0.833,0.833,0.083,0.083,3,,
+정면 맞춤을 뺌,squat_clean_09,squat_clean,True,2,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+정면 맞춤을 뺌,deadlift_03,deadlift,False,6,0.944,0.944,0.056,0.0,3,,
+정면 맞춤을 뺌,deadlift_04,deadlift,False,12,0.944,0.944,0.056,0.0,3,,
+정면 맞춤을 뺌,lunge_01,lunge,False,13,0.795,0.205,0.795,0.0,3,,
+정면 맞춤을 뺌,lunge_02,lunge,False,14,1.0,0.0,1.0,0.0,3,,
+정면 맞춤을 뺌,lunge_03,lunge,False,21,1.0,0.0,1.0,0.0,3,,
+정면 맞춤을 뺌,lunge_04,lunge,False,27,0.988,0.0,0.988,0.012,3,,
+정면 맞춤을 뺌,squat_clean_01,squat_clean,False,11,0.97,0.03,0.0,0.97,3,,
+정면 맞춤을 뺌,squat_clean_02,squat_clean,False,7,1.0,0.0,0.0,1.0,3,,
+정면 맞춤을 뺌,squat_clean_03,squat_clean,False,5,1.0,0.0,0.0,1.0,3,,
+정면 맞춤을 뺌,squat_clean_13,squat_clean,True,7,0.762,0.238,0.0,0.762,3,정면,바벨
+정면 맞춤을 뺌,squat_clean_04,squat_clean,False,12,0.528,0.028,0.444,0.528,2,,
+정면 맞춤을 뺌,deadlift_07,deadlift,True,8,0.542,0.542,0.042,0.417,3,대각선 앞,바벨
+정면 맞춤을 뺌,deadlift_09,deadlift,True,16,0.521,0.521,0.0,0.479,3,대각선 앞,바벨
+정면 맞춤을 뺌,deadlift_11,deadlift,True,10,1.0,1.0,0.0,0.0,3,옆,덤벨
+정면 맞춤을 뺌,deadlift_13,deadlift,True,9,1.0,1.0,0.0,0.0,3,옆,바벨
+정면 맞춤을 뺌,lunge_07,lunge,True,21,1.0,0.0,1.0,0.0,3,대각선 앞,맨몸
+정면 맞춤을 뺌,lunge_09,lunge,True,14,0.429,0.571,0.429,0.0,0,대각선 앞 / 정면,덤벨
+정면 맞춤을 뺌,lunge_11,lunge,True,17,0.059,0.0,0.059,0.941,0,옆,맨몸
+정면 맞춤을 뺌,lunge_13,lunge,True,19,0.982,0.018,0.982,0.0,3,옆,덤벨
+정면 맞춤을 뺌,lunge_15,lunge,True,14,1.0,0.0,1.0,0.0,3,정면,맨몸
+정면 맞춤을 뺌,squat_clean_07,squat_clean,True,6,0.944,0.056,0.0,0.944,3,대각선 앞,바벨
+정면 맞춤을 뺌,squat_clean_11,squat_clean,True,22,0.545,0.455,0.0,0.545,3,대각선 앞,바벨
+정면 맞춤을 뺌,squat_clean_15,squat_clean,True,4,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+좌우 반전을 뺌,deadlift_01,deadlift,False,19,1.0,1.0,0.0,0.0,3,,
+좌우 반전을 뺌,deadlift_02,deadlift,False,12,1.0,1.0,0.0,0.0,3,,
+좌우 반전을 뺌,squat_clean_09,squat_clean,True,2,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+좌우 반전을 뺌,deadlift_03,deadlift,False,6,0.667,0.667,0.333,0.0,3,,
+좌우 반전을 뺌,deadlift_04,deadlift,False,12,1.0,1.0,0.0,0.0,3,,
+좌우 반전을 뺌,lunge_01,lunge,False,13,0.897,0.103,0.897,0.0,3,,
+좌우 반전을 뺌,lunge_02,lunge,False,14,1.0,0.0,1.0,0.0,3,,
+좌우 반전을 뺌,lunge_03,lunge,False,21,1.0,0.0,1.0,0.0,3,,
+좌우 반전을 뺌,lunge_04,lunge,False,27,1.0,0.0,1.0,0.0,3,,
+좌우 반전을 뺌,squat_clean_01,squat_clean,False,11,1.0,0.0,0.0,1.0,3,,
+좌우 반전을 뺌,squat_clean_02,squat_clean,False,7,1.0,0.0,0.0,1.0,3,,
+좌우 반전을 뺌,squat_clean_03,squat_clean,False,5,1.0,0.0,0.0,1.0,3,,
+좌우 반전을 뺌,squat_clean_13,squat_clean,True,7,0.714,0.286,0.0,0.714,3,정면,바벨
+좌우 반전을 뺌,squat_clean_04,squat_clean,False,12,0.444,0.056,0.5,0.444,2,,
+좌우 반전을 뺌,deadlift_07,deadlift,True,8,0.917,0.917,0.0,0.083,3,대각선 앞,바벨
+좌우 반전을 뺌,deadlift_09,deadlift,True,16,0.708,0.708,0.0,0.292,3,대각선 앞,바벨
+좌우 반전을 뺌,deadlift_11,deadlift,True,10,1.0,1.0,0.0,0.0,3,옆,덤벨
+좌우 반전을 뺌,deadlift_13,deadlift,True,9,0.556,0.556,0.0,0.444,3,옆,바벨
+좌우 반전을 뺌,lunge_07,lunge,True,21,1.0,0.0,1.0,0.0,3,대각선 앞,맨몸
+좌우 반전을 뺌,lunge_09,lunge,True,14,0.429,0.571,0.429,0.0,0,대각선 앞 / 정면,덤벨
+좌우 반전을 뺌,lunge_11,lunge,True,17,0.294,0.0,0.294,0.706,1,옆,맨몸
+좌우 반전을 뺌,lunge_13,lunge,True,19,0.281,0.719,0.281,0.0,1,옆,덤벨
+좌우 반전을 뺌,lunge_15,lunge,True,14,1.0,0.0,1.0,0.0,3,정면,맨몸
+좌우 반전을 뺌,squat_clean_07,squat_clean,True,6,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+좌우 반전을 뺌,squat_clean_11,squat_clean,True,22,0.561,0.439,0.0,0.561,3,대각선 앞,바벨
+좌우 반전을 뺌,squat_clean_15,squat_clean,True,4,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+2초를 1초로,deadlift_01,deadlift,False,21,0.889,0.889,0.111,0.0,3,,
+2초를 1초로,deadlift_02,deadlift,False,16,0.958,0.958,0.042,0.0,3,,
+2초를 1초로,squat_clean_09,squat_clean,True,4,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+2초를 1초로,deadlift_03,deadlift,False,8,0.917,0.917,0.083,0.0,3,,
+2초를 1초로,deadlift_04,deadlift,False,14,0.905,0.905,0.071,0.024,3,,
+2초를 1초로,lunge_01,lunge,False,15,1.0,0.0,1.0,0.0,3,,
+2초를 1초로,lunge_02,lunge,False,16,1.0,0.0,1.0,0.0,3,,
+2초를 1초로,lunge_03,lunge,False,23,1.0,0.0,1.0,0.0,3,,
+2초를 1초로,lunge_04,lunge,False,31,0.86,0.0,0.86,0.14,3,,
+2초를 1초로,squat_clean_01,squat_clean,False,13,0.974,0.026,0.0,0.974,3,,
+2초를 1초로,squat_clean_02,squat_clean,False,11,1.0,0.0,0.0,1.0,3,,
+2초를 1초로,squat_clean_03,squat_clean,False,9,1.0,0.0,0.0,1.0,3,,
+2초를 1초로,squat_clean_13,squat_clean,True,9,0.889,0.111,0.0,0.889,3,정면,바벨
+2초를 1초로,squat_clean_04,squat_clean,False,18,0.519,0.056,0.426,0.519,2,,
+2초를 1초로,deadlift_07,deadlift,True,10,0.833,0.833,0.0,0.167,3,대각선 앞,바벨
+2초를 1초로,deadlift_09,deadlift,True,18,0.481,0.481,0.0,0.519,1,대각선 앞,바벨
+2초를 1초로,deadlift_11,deadlift,True,16,1.0,1.0,0.0,0.0,3,옆,덤벨
+2초를 1초로,deadlift_13,deadlift,True,11,0.758,0.758,0.0,0.242,3,옆,바벨
+2초를 1초로,lunge_07,lunge,True,23,1.0,0.0,1.0,0.0,3,대각선 앞,맨몸
+2초를 1초로,lunge_09,lunge,True,18,0.352,0.648,0.352,0.0,0,대각선 앞 / 정면,덤벨
+2초를 1초로,lunge_11,lunge,True,19,0.0,0.0,0.0,1.0,0,옆,맨몸
+2초를 1초로,lunge_13,lunge,True,21,0.794,0.206,0.794,0.0,3,옆,덤벨
+2초를 1초로,lunge_15,lunge,True,16,1.0,0.0,1.0,0.0,3,정면,맨몸
+2초를 1초로,squat_clean_07,squat_clean,True,8,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+2초를 1초로,squat_clean_11,squat_clean,True,24,0.5,0.5,0.0,0.5,2,대각선 앞,바벨
+2초를 1초로,squat_clean_15,squat_clean,True,6,0.833,0.167,0.0,0.833,3,대각선 앞,바벨
+전체 후처리를 넣음,deadlift_01,deadlift,False,19,0.965,0.965,0.035,0.0,3,,
+전체 후처리를 넣음,deadlift_02,deadlift,False,12,1.0,1.0,0.0,0.0,3,,
+전체 후처리를 넣음,squat_clean_09,squat_clean,True,2,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+전체 후처리를 넣음,deadlift_03,deadlift,False,6,0.833,0.833,0.167,0.0,3,,
+전체 후처리를 넣음,deadlift_04,deadlift,False,12,0.944,0.944,0.056,0.0,3,,
+전체 후처리를 넣음,lunge_01,lunge,False,13,1.0,0.0,1.0,0.0,3,,
+전체 후처리를 넣음,lunge_02,lunge,False,14,1.0,0.0,1.0,0.0,3,,
+전체 후처리를 넣음,lunge_03,lunge,False,21,1.0,0.0,1.0,0.0,3,,
+전체 후처리를 넣음,lunge_04,lunge,False,27,0.914,0.062,0.914,0.025,3,,
+전체 후처리를 넣음,squat_clean_01,squat_clean,False,11,1.0,0.0,0.0,1.0,3,,
+전체 후처리를 넣음,squat_clean_02,squat_clean,False,7,1.0,0.0,0.0,1.0,3,,
+전체 후처리를 넣음,squat_clean_03,squat_clean,False,5,1.0,0.0,0.0,1.0,3,,
+전체 후처리를 넣음,squat_clean_13,squat_clean,True,7,0.81,0.19,0.0,0.81,3,정면,바벨
+전체 후처리를 넣음,squat_clean_04,squat_clean,False,12,0.389,0.0,0.611,0.389,0,,
+전체 후처리를 넣음,deadlift_07,deadlift,True,8,0.875,0.875,0.0,0.125,3,대각선 앞,바벨
+전체 후처리를 넣음,deadlift_09,deadlift,True,16,0.396,0.396,0.0,0.604,1,대각선 앞,바벨
+전체 후처리를 넣음,deadlift_11,deadlift,True,10,1.0,1.0,0.0,0.0,3,옆,덤벨
+전체 후처리를 넣음,deadlift_13,deadlift,True,9,0.926,0.926,0.0,0.074,3,옆,바벨
+전체 후처리를 넣음,lunge_07,lunge,True,21,1.0,0.0,1.0,0.0,3,대각선 앞,맨몸
+전체 후처리를 넣음,lunge_09,lunge,True,14,0.643,0.357,0.643,0.0,3,대각선 앞 / 정면,덤벨
+전체 후처리를 넣음,lunge_11,lunge,True,17,0.0,0.0,0.0,1.0,0,옆,맨몸
+전체 후처리를 넣음,lunge_13,lunge,True,19,0.93,0.07,0.93,0.0,3,옆,덤벨
+전체 후처리를 넣음,lunge_15,lunge,True,14,1.0,0.0,1.0,0.0,3,정면,맨몸
+전체 후처리를 넣음,squat_clean_07,squat_clean,True,6,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+전체 후처리를 넣음,squat_clean_11,squat_clean,True,22,0.561,0.439,0.0,0.561,3,대각선 앞,바벨
+전체 후처리를 넣음,squat_clean_15,squat_clean,True,4,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+MLP를 LSTM으로,deadlift_01,deadlift,False,19,0.93,0.93,0.0,0.07,3,,
+MLP를 LSTM으로,deadlift_02,deadlift,False,12,0.972,0.972,0.028,0.0,3,,
+MLP를 LSTM으로,squat_clean_09,squat_clean,True,2,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+MLP를 LSTM으로,deadlift_03,deadlift,False,6,0.833,0.833,0.167,0.0,3,,
+MLP를 LSTM으로,deadlift_04,deadlift,False,12,0.75,0.75,0.25,0.0,2,,
+MLP를 LSTM으로,lunge_01,lunge,False,13,0.974,0.026,0.974,0.0,3,,
+MLP를 LSTM으로,lunge_02,lunge,False,14,1.0,0.0,1.0,0.0,3,,
+MLP를 LSTM으로,lunge_03,lunge,False,21,1.0,0.0,1.0,0.0,3,,
+MLP를 LSTM으로,lunge_04,lunge,False,27,1.0,0.0,1.0,0.0,3,,
+MLP를 LSTM으로,squat_clean_01,squat_clean,False,11,1.0,0.0,0.0,1.0,3,,
+MLP를 LSTM으로,squat_clean_02,squat_clean,False,7,1.0,0.0,0.0,1.0,3,,
+MLP를 LSTM으로,squat_clean_03,squat_clean,False,5,1.0,0.0,0.0,1.0,3,,
+MLP를 LSTM으로,squat_clean_13,squat_clean,True,7,0.762,0.238,0.0,0.762,3,정면,바벨
+MLP를 LSTM으로,squat_clean_04,squat_clean,False,12,0.583,0.111,0.306,0.583,2,,
+MLP를 LSTM으로,deadlift_07,deadlift,True,8,0.833,0.833,0.083,0.083,3,대각선 앞,바벨
+MLP를 LSTM으로,deadlift_09,deadlift,True,16,0.771,0.771,0.0,0.229,2,대각선 앞,바벨
+MLP를 LSTM으로,deadlift_11,deadlift,True,10,0.733,0.733,0.0,0.267,3,옆,덤벨
+MLP를 LSTM으로,deadlift_13,deadlift,True,9,0.778,0.778,0.111,0.111,3,옆,바벨
+MLP를 LSTM으로,lunge_07,lunge,True,21,1.0,0.0,1.0,0.0,3,대각선 앞,맨몸
+MLP를 LSTM으로,lunge_09,lunge,True,14,0.095,0.905,0.095,0.0,0,대각선 앞 / 정면,덤벨
+MLP를 LSTM으로,lunge_11,lunge,True,17,0.0,0.0,0.0,1.0,0,옆,맨몸
+MLP를 LSTM으로,lunge_13,lunge,True,19,0.947,0.053,0.947,0.0,3,옆,덤벨
+MLP를 LSTM으로,lunge_15,lunge,True,14,1.0,0.0,1.0,0.0,3,정면,맨몸
+MLP를 LSTM으로,squat_clean_07,squat_clean,True,6,0.944,0.056,0.0,0.944,3,대각선 앞,바벨
+MLP를 LSTM으로,squat_clean_11,squat_clean,True,22,0.591,0.409,0.0,0.591,3,대각선 앞,바벨
+MLP를 LSTM으로,squat_clean_15,squat_clean,True,4,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+팔(팔꿈치~손)을 뺌,deadlift_01,deadlift,False,19,1.0,1.0,0.0,0.0,3,,
+팔(팔꿈치~손)을 뺌,deadlift_02,deadlift,False,12,1.0,1.0,0.0,0.0,3,,
+팔(팔꿈치~손)을 뺌,squat_clean_09,squat_clean,True,2,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+팔(팔꿈치~손)을 뺌,deadlift_03,deadlift,False,6,0.722,0.722,0.111,0.167,3,,
+팔(팔꿈치~손)을 뺌,deadlift_04,deadlift,False,12,1.0,1.0,0.0,0.0,3,,
+팔(팔꿈치~손)을 뺌,lunge_01,lunge,False,13,1.0,0.0,1.0,0.0,3,,
+팔(팔꿈치~손)을 뺌,lunge_02,lunge,False,14,1.0,0.0,1.0,0.0,3,,
+팔(팔꿈치~손)을 뺌,lunge_03,lunge,False,21,1.0,0.0,1.0,0.0,3,,
+팔(팔꿈치~손)을 뺌,lunge_04,lunge,False,27,0.975,0.025,0.975,0.0,3,,
+팔(팔꿈치~손)을 뺌,squat_clean_01,squat_clean,False,11,1.0,0.0,0.0,1.0,3,,
+팔(팔꿈치~손)을 뺌,squat_clean_02,squat_clean,False,7,1.0,0.0,0.0,1.0,3,,
+팔(팔꿈치~손)을 뺌,squat_clean_03,squat_clean,False,5,1.0,0.0,0.0,1.0,3,,
+팔(팔꿈치~손)을 뺌,squat_clean_13,squat_clean,True,7,0.429,0.286,0.286,0.429,2,정면,바벨
+팔(팔꿈치~손)을 뺌,squat_clean_04,squat_clean,False,12,0.667,0.222,0.111,0.667,3,,
+팔(팔꿈치~손)을 뺌,deadlift_07,deadlift,True,8,0.625,0.625,0.125,0.25,3,대각선 앞,바벨
+팔(팔꿈치~손)을 뺌,deadlift_09,deadlift,True,16,0.667,0.667,0.0,0.333,3,대각선 앞,바벨
+팔(팔꿈치~손)을 뺌,deadlift_11,deadlift,True,10,0.733,0.733,0.0,0.267,3,옆,덤벨
+팔(팔꿈치~손)을 뺌,deadlift_13,deadlift,True,9,0.444,0.444,0.0,0.556,0,옆,바벨
+팔(팔꿈치~손)을 뺌,lunge_07,lunge,True,21,1.0,0.0,1.0,0.0,3,대각선 앞,맨몸
+팔(팔꿈치~손)을 뺌,lunge_09,lunge,True,14,1.0,0.0,1.0,0.0,3,대각선 앞 / 정면,덤벨
+팔(팔꿈치~손)을 뺌,lunge_11,lunge,True,17,0.922,0.0,0.922,0.078,3,옆,맨몸
+팔(팔꿈치~손)을 뺌,lunge_13,lunge,True,19,0.877,0.053,0.877,0.07,3,옆,덤벨
+팔(팔꿈치~손)을 뺌,lunge_15,lunge,True,14,1.0,0.0,1.0,0.0,3,정면,맨몸
+팔(팔꿈치~손)을 뺌,squat_clean_07,squat_clean,True,6,1.0,0.0,0.0,1.0,3,대각선 앞,바벨
+팔(팔꿈치~손)을 뺌,squat_clean_11,squat_clean,True,22,0.394,0.606,0.0,0.394,0,대각선 앞,바벨
+팔(팔꿈치~손)을 뺌,squat_clean_15,squat_clean,True,4,1.0,0.0,0.0,1.0,3,대각선 앞,바벨

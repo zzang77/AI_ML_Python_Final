@@ -1,0 +1,4 @@
+﻿정답,원본,deadlift,lunge,squat_clean,예측,조각 정확도
+deadlift,deadlift_05,0.3745,0.3264,0.2991,deadlift,0.6364
+lunge,lunge_05,0.3778,0.3211,0.3012,deadlift,0.0
+squat_clean,squat_clean_05,0.3494,0.4194,0.2312,lunge,0.0

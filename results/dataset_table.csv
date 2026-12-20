@@ -1,0 +1,25 @@
+﻿이름,클래스,원본 영상,용도,구간(초),프레임,1초 조각,다리 뒤바뀜 프레임,튀는 값,다리 visibility 평균,믿을 수 없는 다리 값(%),주소
+squat_clean_01,squat_clean,squat_clean_01,train,0.3~7.6,219,13,0,0,0.78,8.96,https://www.youtube.com/shorts/7fHb7lDvUHI
+squat_clean_02a,squat_clean,squat_clean_02,train,0.0~3.6,108,6,0,0,0.74,18.52,https://www.youtube.com/shorts/Yohb8FOHwAA
+squat_clean_02b,squat_clean,squat_clean_02,train,21.9~25.2,95,5,0,0,0.69,24.47,https://www.youtube.com/shorts/Yohb8FOHwAA
+squat_clean_03a,squat_clean,squat_clean_03,train,4.9~8.2,96,5,0,3,0.5,41.67,https://www.youtube.com/watch?v=bEIaRmnhW-w
+squat_clean_03b,squat_clean,squat_clean_03,train,12.9~16.0,86,4,0,0,0.57,34.88,https://www.youtube.com/watch?v=bEIaRmnhW-w
+squat_clean_04a,squat_clean,squat_clean_04,train,22.2~26.6,118,6,0,15,0.51,47.99,https://www.youtube.com/shorts/rUE8tA4H92M
+squat_clean_04b,squat_clean,squat_clean_04,train,30.3~34.8,101,5,1,2,0.57,38.24,https://www.youtube.com/shorts/rUE8tA4H92M
+squat_clean_04c,squat_clean,squat_clean_04,train,42.3~46.6,120,7,0,42,0.52,47.4,https://www.youtube.com/shorts/rUE8tA4H92M
+squat_clean_05a,squat_clean,squat_clean_05,test,0.0~3.8,114,6,0,0,0.87,5.81,https://www.youtube.com/shorts/bo3LFupX-AI
+squat_clean_05b,squat_clean,squat_clean_05,test,4.4~7.8,102,5,0,0,0.86,2.7,https://www.youtube.com/shorts/bo3LFupX-AI
+squat_clean_05c,squat_clean,squat_clean_05,test,8.0~11.9,117,6,0,0,0.87,3.1,https://www.youtube.com/shorts/bo3LFupX-AI
+squat_clean_05d,squat_clean,squat_clean_05,test,12.4~16.3,117,6,0,0,0.86,6.84,https://www.youtube.com/shorts/bo3LFupX-AI
+lunge_01,lunge,lunge_01,train,9.8~18.0,246,15,0,2,0.94,0.25,https://www.youtube.com/watch?v=BvnVtpQkrHE
+lunge_02,lunge,lunge_02,train,0.4~9.0,258,16,0,0,0.93,0.0,https://www.youtube.com/shorts/wkPpcAqvats
+lunge_03,lunge,lunge_03,train,11.5~23.5,360,23,0,0,0.85,6.01,https://www.youtube.com/watch?v=3TM-vVWuLYE
+lunge_04a,lunge,lunge_04,train,9.6~17.3,231,14,0,0,0.85,9.09,https://www.youtube.com/watch?v=GA-GIqoOWek
+lunge_04b,lunge,lunge_04,train,19.0~28.3,279,17,0,0,0.78,17.47,https://www.youtube.com/watch?v=GA-GIqoOWek
+lunge_05,lunge,lunge_05,test,1.0~12.2,330,21,0,3,0.83,12.2,https://www.youtube.com/shorts/2zveAzT22Uk
+deadlift_01,deadlift,deadlift_01,train,2.2~13.6,342,21,0,0,0.7,25.0,https://www.youtube.com/watch?v=yPqv3ejnZvc
+deadlift_02a,deadlift,deadlift_02,train,0.9~5.1,126,7,0,0,0.88,0.69,https://www.youtube.com/watch?v=1ZXobu7JvvE
+deadlift_02b,deadlift,deadlift_02,train,6.1~11.4,158,9,0,0,0.84,6.09,https://www.youtube.com/watch?v=1ZXobu7JvvE
+deadlift_03,deadlift,deadlift_03,train,4.2~8.7,135,8,0,0,0.61,41.3,https://www.youtube.com/shorts/HNH_5x0YQ1o
+deadlift_04,deadlift,deadlift_04,train,3.4~11.0,227,14,0,0,0.21,87.44,https://www.youtube.com/shorts/g5u75sgpn04
+deadlift_05,deadlift,deadlift_05,test,0.0~11.7,351,22,0,0,0.45,58.19,https://www.youtube.com/shorts/6rIn__PHAYQ

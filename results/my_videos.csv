@@ -1,0 +1,7 @@
+﻿영상,정답,찍은 방향,길이(초),믿을 수 없는 다리 값(%),베이스라인 조각 정확도,베이스라인 맞힌 조각(시드 3개 합계),"베이스라인 영상의 답(시드 0,1,2)",베이스라인 맞힌 시드,평가 때 최종 조각 정확도,평가 때 최종 맞힌 조각(시드 3개 합계),"평가 때 최종 영상의 답(시드 0,1,2)",평가 때 최종 맞힌 시드,최종 조각 정확도,최종 맞힌 조각(시드 3개 합계),"최종 영상의 답(시드 0,1,2)",최종 맞힌 시드
+deadlift_21,deadlift,대각선 앞,26.0,2.0,0.693,106/153,"deadlift, deadlift, deadlift",3/3,0.939,138/147,"deadlift, deadlift, deadlift",3/3,0.51,75/147,"deadlift, squat_clean, deadlift",2/3
+deadlift_22,deadlift,옆,21.0,51.4,1.0,123/123,"deadlift, deadlift, deadlift",3/3,1.0,117/117,"deadlift, deadlift, deadlift",3/3,1.0,117/117,"deadlift, deadlift, deadlift",3/3
+lunge_21,lunge,대각선 앞,16.0,14.8,0.989,92/93,"lunge, lunge, lunge",3/3,1.0,87/87,"lunge, lunge, lunge",3/3,1.0,87/87,"lunge, lunge, lunge",3/3
+lunge_22,lunge,옆,16.0,6.1,0.925,86/93,"lunge, lunge, lunge",3/3,1.0,87/87,"lunge, lunge, lunge",3/3,1.0,87/87,"lunge, lunge, lunge",3/3
+squat_clean_21,squat_clean,대각선 앞,27.5,0.5,0.481,78/162,"squat_clean, squat_clean, squat_clean",3/3,0.442,69/156,"deadlift, deadlift, deadlift",0/3,0.962,150/156,"squat_clean, squat_clean, squat_clean",3/3
+squat_clean_22,squat_clean,옆,27.8,51.8,0.562,91/162,"squat_clean, squat_clean, squat_clean",3/3,0.577,90/156,"squat_clean, squat_clean, squat_clean",3/3,0.16,25/156,"deadlift, deadlift, deadlift",0/3
