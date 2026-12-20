@@ -1,0 +1,15 @@
+# Python 3.9.25 (Windows 11)에서 실제로 실행한 버전
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+matplotlib==3.9.4
+pillow==11.3.0
+torch==2.8.0
+viser==1.1.1
+
+# 아래는 영상에서 관절 좌표를 새로 추출할 때만 사용 (p1, f7, f8)
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.9
+pytubefix==11.4.0
+tqdm==4.70.1
